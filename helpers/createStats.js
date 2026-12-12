@@ -18,6 +18,10 @@ const showUsage = () => {
   console.error();
 };
 
+// Share of a locale's clips, 0 for a locale with no clips (not NaN, which JSON writes as null)
+const ratio = (value, clips) =>
+  clips ? Number((value / clips).toFixed(4)) : 0;
+
 const scriptedSpeech = async (statsFolder) => {
   const stats = await fs.readdir(statsFolder);
 
@@ -36,11 +40,11 @@ const scriptedSpeech = async (statsFolder) => {
     const localeSplits = l.splits;
 
     for (const [key, value] of Object.entries(localeSplits.age)) {
-      localeSplits.age[key] = Number((value / numOfClips).toFixed(4));
+      localeSplits.age[key] = ratio(value, numOfClips);
     }
 
     for (const [key, value] of Object.entries(localeSplits.gender)) {
-      localeSplits.gender[key] = Number((value / numOfClips).toFixed(4));
+      localeSplits.gender[key] = ratio(value, numOfClips);
     }
 
     completeStats["locales"][locale] = l;
@@ -86,11 +90,11 @@ const spontaneousSpeech = async (statsFolder) => {
     const numOfClips = l.clips;
 
     for (const [key, value] of Object.entries(l.demographics.age)) {
-      l.demographics.age[key] = Number((value / numOfClips).toFixed(4));
+      l.demographics.age[key] = ratio(value, numOfClips);
     }
 
     for (const [key, value] of Object.entries(l.demographics.gender)) {
-      l.demographics.gender[key] = Number((value / numOfClips).toFixed(4));
+      l.demographics.gender[key] = ratio(value, numOfClips);
     }
 
     completeStats["locales"][locale] = l;

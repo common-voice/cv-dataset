@@ -2,6 +2,24 @@
 
 ## Current Release
 
+### [Corpus 6.0](sps-corpus-6.0-2026-12-04.json)
+
+- **Date released**: 14 December 2026
+- **Clip cut-off date**: 04 December 2026
+- **Total hours**: 551
+- **Total validated hours**: 304
+- **Number of languages**: 89
+
+**New languages since last release**: Bengali (`bn`), Corsican (`co`), Northwest Gbaya (`gya`), Hungarian (`hu`), Igbo (`ig`), Ikposso (`kpo`), Brazilian Portuguese (`pt-BR`), Shan (`shn`), Xichangana (`ts-MZ`)
+
+#### Data Fixes in Corpus 6.0
+
+Our quality checks of the recent releases found some data issues, now fixed. These affect the statistics here:
+
+- **Data after the cut-off:** transcriptions, votes and reports added after the cut-off date were read. Only data up to the cut-off is now used.
+
+## Past Releases
+
 ### [Corpus 5.0](sps-corpus-5.0-2026-09-11.json)
 
 - **Date released**: 16 September 2026
@@ -15,8 +33,6 @@
 #### Statistics Corrections for Corpus 1.0 to 4.0
 
 - The statistics of Corpus 1.0, 2.0, 3.0 and 4.0 counted some recordings of Bukusu (`bxk`), Kabardian (`kbd`), and Papantla Totonac (`top`) multiple times, because of a bug. This happened for a single user per dataset, where the user changed their demographics during the initial period of SPS data collection where SCS profiles were not yet available. The bug is found and fixed in v5.0, and for completeness we also updated the statistics of older datasets to match the reality.
-
-## Past Releases
 
 ### [Corpus 4.0](sps-corpus-4.0-2026-06-12.json)
 
