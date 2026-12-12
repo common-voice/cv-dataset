@@ -1,0 +1,3858 @@
+{
+  "locales": {
+    "ady": {
+      "locale": "ady",
+      "clips": 63,
+      "users": 1,
+      "questions": {
+        "total": 128,
+        "validated": 34,
+        "invalidated": 0,
+        "other": 94,
+        "has_audio": 128,
+        "avg_recordings_per_question": 0.49
+      },
+      "audios": {
+        "total": 63,
+        "transcribed_validated": 0,
+        "transcribed_pending": 0,
+        "not_transcribed": 63
+      },
+      "transcriptions": {
+        "total": 0,
+        "validated": 0,
+        "not_yet_validated": 0,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 1148256,
+        "total_hrs": 0.31,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 18226,
+        "min_ms": 4248,
+        "max_ms": 59760,
+        "avg_chars_per_sec": 0
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0,
+          "thirties": 1,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0,
+          "male_masculine": 0,
+          "female_feminine": 1,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "abzakh": 0,
+          "bzhedug": 0,
+          "hatikuay": 0,
+          "shapsug": 0,
+          "temirgoy": 0,
+          "ubykh": 0,
+          "user_defined": 126
+        },
+        "variant": {
+          "ady-Cyrl": 0,
+          "ady-Cyrl-JOR": 0,
+          "ady-Cyrl-SY": 0,
+          "ady-Cyrl-TR": 0,
+          "ady-Latn-TR-t-ady-cyrl": 0,
+          "ady-RU": 63
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 6800569,
+      "checksum": "a2ec3bc35174287894aad753eff823010e320e89bb80f7f4b5aa7e28907a1ba9",
+      "generated_at": "2026-12-09T21:37:40.349Z"
+    },
+    "am": {
+      "locale": "am",
+      "clips": 0,
+      "users": 0,
+      "questions": {
+        "total": 60,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 60,
+        "has_audio": 2,
+        "avg_recordings_per_question": 0
+      },
+      "audios": {
+        "total": 0,
+        "transcribed_validated": 0,
+        "transcribed_pending": 0,
+        "not_transcribed": 0
+      },
+      "transcriptions": {
+        "total": 0,
+        "validated": 0,
+        "not_yet_validated": 0,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 0,
+        "total_hrs": 0,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 0,
+        "min_ms": 0,
+        "max_ms": 0,
+        "avg_chars_per_sec": 0
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0,
+          "thirties": 0,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0,
+          "male_masculine": 0,
+          "female_feminine": 0,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {},
+        "variant": {}
+      },
+      "reported": {
+        "clips": 1,
+        "reasons": {
+          "other": 1
+        }
+      },
+      "size": 21922,
+      "checksum": "b6f8cc7a05e48e6e28ee0650e394ddc4071e071e095f9113e6b05c0b6751f002",
+      "generated_at": "2026-12-09T21:39:47.629Z"
+    },
+    "an": {
+      "locale": "an",
+      "clips": 13,
+      "users": 1,
+      "questions": {
+        "total": 334,
+        "validated": 112,
+        "invalidated": 0,
+        "other": 222,
+        "has_audio": 220,
+        "avg_recordings_per_question": 0.06
+      },
+      "audios": {
+        "total": 13,
+        "transcribed_validated": 0,
+        "transcribed_pending": 13,
+        "not_transcribed": 0
+      },
+      "transcriptions": {
+        "total": 13,
+        "validated": 0,
+        "not_yet_validated": 13,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 408024,
+        "total_hrs": 0.11,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 31386,
+        "min_ms": 288,
+        "max_ms": 92448,
+        "avg_chars_per_sec": 7.75
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0,
+          "thirties": 0,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 1,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 1,
+          "male_masculine": 0,
+          "female_feminine": 0,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "user_defined": 13
+        },
+        "variant": {
+          "": 13
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 2424258,
+      "checksum": "910768eca0a32100669068b92d3996bc8a1f0a7fb6755edbcb17535e52302401",
+      "generated_at": "2026-12-09T21:37:30.619Z"
+    },
+    "ba": {
+      "locale": "ba",
+      "clips": 20,
+      "users": 3,
+      "questions": {
+        "total": 167,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 167,
+        "has_audio": 114,
+        "avg_recordings_per_question": 0.18
+      },
+      "audios": {
+        "total": 20,
+        "transcribed_validated": 0,
+        "transcribed_pending": 16,
+        "not_transcribed": 4
+      },
+      "transcriptions": {
+        "total": 16,
+        "validated": 0,
+        "not_yet_validated": 16,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 494604,
+        "total_hrs": 0.13,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 24730,
+        "min_ms": 3888,
+        "max_ms": 72900,
+        "avg_chars_per_sec": 5.85
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 1,
+          "thirties": 0,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.45,
+          "male_masculine": 0.55,
+          "female_feminine": 0,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "user_defined": 15,
+          "": 11
+        },
+        "variant": {
+          "": 20
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 2931457,
+      "checksum": "64ea9949d6fdf299e07beebdc696c28296e409fc2fd5080b9e962598540750aa",
+      "generated_at": "2026-12-09T21:38:34.736Z"
+    },
+    "bn": {
+      "locale": "bn",
+      "clips": 22,
+      "users": 2,
+      "questions": {
+        "total": 65,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 65,
+        "has_audio": 21,
+        "avg_recordings_per_question": 1.05
+      },
+      "audios": {
+        "total": 22,
+        "transcribed_validated": 0,
+        "transcribed_pending": 1,
+        "not_transcribed": 21
+      },
+      "transcriptions": {
+        "total": 1,
+        "validated": 0,
+        "not_yet_validated": 1,
+        "edited": 1,
+        "edited_pct": 100
+      },
+      "duration": {
+        "total_ms": 907632,
+        "total_hrs": 0.25,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 41256,
+        "min_ms": 10800,
+        "max_ms": 103356,
+        "avg_chars_per_sec": 11.24
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0.2273,
+          "teens": 0,
+          "twenties": 0.7727,
+          "thirties": 0,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 1,
+          "male_masculine": 0,
+          "female_feminine": 0,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "": 22
+        },
+        "variant": {
+          "": 22
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 5349826,
+      "checksum": "107c1fe8ca3a859edcfbffb4f50e9e4f44fc29183e2ee8a6bd53e2e49be97bd5",
+      "generated_at": "2026-12-09T21:39:54.493Z"
+    },
+    "ca": {
+      "locale": "ca",
+      "clips": 23,
+      "users": 4,
+      "questions": {
+        "total": 74,
+        "validated": 14,
+        "invalidated": 0,
+        "other": 60,
+        "has_audio": 68,
+        "avg_recordings_per_question": 0.34
+      },
+      "audios": {
+        "total": 23,
+        "transcribed_validated": 0,
+        "transcribed_pending": 2,
+        "not_transcribed": 21
+      },
+      "transcriptions": {
+        "total": 2,
+        "validated": 0,
+        "not_yet_validated": 2,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 537912,
+        "total_hrs": 0.14,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 23387,
+        "min_ms": 3240,
+        "max_ms": 73476,
+        "avg_chars_per_sec": 6.48
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0,
+          "thirties": 0.2174,
+          "fourties": 0.3043,
+          "fifties": 0.4783,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.2174,
+          "male_masculine": 0.4783,
+          "female_feminine": 0.3043,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "balearic": 0,
+          "central": 5,
+          "learner_es": 0,
+          "learner_other": 0,
+          "northern": 0,
+          "northwestern": 0,
+          "valencian": 0,
+          "user_defined": 5,
+          "": 13
+        },
+        "variant": {
+          "ca-algueres": 0,
+          "ca-balear": 0,
+          "ca-central": 23,
+          "ca-northern": 0,
+          "ca-nwestern": 0,
+          "ca-valencia-alacant": 0,
+          "ca-valencia-central": 0,
+          "ca-valencia-northern": 0,
+          "ca-valencia-southern": 0,
+          "ca-valencia-tortosi": 0
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 2911502,
+      "checksum": "d1864db64747514db7c1e87c5d6b2af318506049543f7255d171d0ba9375acde",
+      "generated_at": "2026-12-09T21:37:52.549Z"
+    },
+    "co": {
+      "locale": "co",
+      "clips": 8,
+      "users": 3,
+      "questions": {
+        "total": 70,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 70,
+        "has_audio": 8,
+        "avg_recordings_per_question": 1
+      },
+      "audios": {
+        "total": 8,
+        "transcribed_validated": 0,
+        "transcribed_pending": 0,
+        "not_transcribed": 8
+      },
+      "transcriptions": {
+        "total": 0,
+        "validated": 0,
+        "not_yet_validated": 0,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 287208,
+        "total_hrs": 0.07,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 35901,
+        "min_ms": 4788,
+        "max_ms": 77220,
+        "avg_chars_per_sec": 0
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0.25,
+          "teens": 0,
+          "twenties": 0.125,
+          "thirties": 0,
+          "fourties": 0.625,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.875,
+          "male_masculine": 0,
+          "female_feminine": 0.125,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "": 8
+        },
+        "variant": {
+          "": 8
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 1704751,
+      "checksum": "ac1097e3ef0eaae4fcc832100c8f73d27b3228bb38af749a54a97c8271c4850c",
+      "generated_at": "2026-12-09T21:39:50.526Z"
+    },
+    "da": {
+      "locale": "da",
+      "clips": 2,
+      "users": 2,
+      "questions": {
+        "total": 94,
+        "validated": 10,
+        "invalidated": 0,
+        "other": 84,
+        "has_audio": 2,
+        "avg_recordings_per_question": 1
+      },
+      "audios": {
+        "total": 2,
+        "transcribed_validated": 0,
+        "transcribed_pending": 2,
+        "not_transcribed": 0
+      },
+      "transcriptions": {
+        "total": 2,
+        "validated": 0,
+        "not_yet_validated": 2,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 17460,
+        "total_hrs": 0,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 8730,
+        "min_ms": 7200,
+        "max_ms": 10260,
+        "avg_chars_per_sec": 9.08
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0,
+          "thirties": 1,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.5,
+          "male_masculine": 0.5,
+          "female_feminine": 0,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "user_defined": 1,
+          "": 1
+        },
+        "variant": {
+          "": 2
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 103713,
+      "checksum": "e108938b9a0be13a2eac7f429798d46b0945204d7a8c87b66ebe8cc6ed520dd1",
+      "generated_at": "2026-12-09T21:37:48.574Z"
+    },
+    "de": {
+      "locale": "de",
+      "clips": 194,
+      "users": 16,
+      "questions": {
+        "total": 165,
+        "validated": 95,
+        "invalidated": 8,
+        "other": 62,
+        "has_audio": 140,
+        "avg_recordings_per_question": 1.39
+      },
+      "audios": {
+        "total": 194,
+        "transcribed_validated": 8,
+        "transcribed_pending": 40,
+        "not_transcribed": 146
+      },
+      "transcriptions": {
+        "total": 48,
+        "validated": 8,
+        "not_yet_validated": 40,
+        "edited": 4,
+        "edited_pct": 8.33
+      },
+      "duration": {
+        "total_ms": 2503332,
+        "total_hrs": 0.69,
+        "validated_ms": 86508,
+        "validated_hrs": 0.02,
+        "avg_ms": 12904,
+        "min_ms": 3312,
+        "max_ms": 104760,
+        "avg_chars_per_sec": 8.36
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0.0103,
+          "teens": 0,
+          "twenties": 0.1649,
+          "thirties": 0.0619,
+          "fourties": 0.1082,
+          "fifties": 0.0258,
+          "sixties": 0.5361,
+          "seventies": 0.0928,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.2732,
+          "male_masculine": 0.2268,
+          "female_feminine": 0.5,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "austria": 0,
+          "belgium": 0,
+          "brazil": 0,
+          "bulgaria": 0,
+          "canada": 0,
+          "czechia": 0,
+          "denmark": 0,
+          "finland": 0,
+          "france": 0,
+          "germany": 170,
+          "greece": 0,
+          "hungary": 0,
+          "italy": 0,
+          "kazakhstan": 0,
+          "liechtenstein": 0,
+          "lithuania": 0,
+          "luxembourg": 0,
+          "namibia": 0,
+          "netherlands": 0,
+          "paraguay": 0,
+          "poland": 0,
+          "romania": 0,
+          "russia": 0,
+          "slovakia": 0,
+          "slovenia": 0,
+          "switzerland": 0,
+          "turkey": 0,
+          "united_kingdom": 0,
+          "united_states": 0,
+          "user_defined": 11,
+          "": 22
+        },
+        "variant": {
+          "": 194
+        }
+      },
+      "reported": {
+        "clips": 2,
+        "reasons": {
+          "different_language": 1,
+          "other": 1
+        }
+      },
+      "size": 14849720,
+      "checksum": "cca844cb68a04bb687aeb32baa1b96689d7e784e88382181dec0ba44cdb30096",
+      "generated_at": "2026-12-09T21:38:29.731Z"
+    },
+    "en": {
+      "locale": "en",
+      "clips": 477,
+      "users": 115,
+      "questions": {
+        "total": 537,
+        "validated": 326,
+        "invalidated": 52,
+        "other": 159,
+        "has_audio": 471,
+        "avg_recordings_per_question": 1.01
+      },
+      "audios": {
+        "total": 477,
+        "transcribed_validated": 131,
+        "transcribed_pending": 11,
+        "not_transcribed": 335
+      },
+      "transcriptions": {
+        "total": 142,
+        "validated": 131,
+        "not_yet_validated": 11,
+        "edited": 25,
+        "edited_pct": 17.61
+      },
+      "duration": {
+        "total_ms": 5447124,
+        "total_hrs": 1.51,
+        "validated_ms": 1659024,
+        "validated_hrs": 0.46,
+        "avg_ms": 11420,
+        "min_ms": 900,
+        "max_ms": 126288,
+        "avg_chars_per_sec": 6.75
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0.0147,
+          "teens": 0.0419,
+          "twenties": 0.4822,
+          "thirties": 0.2642,
+          "fourties": 0.0881,
+          "fifties": 0.0398,
+          "sixties": 0.0608,
+          "seventies": 0.0084,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.3669,
+          "male_masculine": 0.2432,
+          "female_feminine": 0.2013,
+          "intersex": 0,
+          "transgender": 0.1719,
+          "non-binary": 0.0084,
+          "do_not_wish_to_say": 0.0084
+        },
+        "accent": {
+          "african": 3,
+          "australia": 0,
+          "bermuda": 0,
+          "canada": 18,
+          "england": 89,
+          "hongkong": 0,
+          "indian": 5,
+          "ireland": 0,
+          "malaysia": 0,
+          "newzealand": 0,
+          "philippines": 0,
+          "scotland": 0,
+          "singapore": 0,
+          "southatlandtic": 0,
+          "us": 62,
+          "wales": 0,
+          "user_defined": 68,
+          "": 281
+        },
+        "variant": {
+          "": 477
+        }
+      },
+      "reported": {
+        "clips": 36,
+        "reasons": {
+          "different_language": 34,
+          "other": 2
+        }
+      },
+      "size": 33527400,
+      "checksum": "e8a189b81d13552e663ab798e13981fa954945640c93f13b5d745111fe176bb1",
+      "generated_at": "2026-12-09T21:37:09.707Z"
+    },
+    "eo": {
+      "locale": "eo",
+      "clips": 27,
+      "users": 2,
+      "questions": {
+        "total": 81,
+        "validated": 2,
+        "invalidated": 0,
+        "other": 79,
+        "has_audio": 80,
+        "avg_recordings_per_question": 0.34
+      },
+      "audios": {
+        "total": 27,
+        "transcribed_validated": 0,
+        "transcribed_pending": 17,
+        "not_transcribed": 10
+      },
+      "transcriptions": {
+        "total": 17,
+        "validated": 0,
+        "not_yet_validated": 17,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 562824,
+        "total_hrs": 0.15,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 20845,
+        "min_ms": 5976,
+        "max_ms": 53136,
+        "avg_chars_per_sec": 6.86
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 1,
+          "thirties": 0,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0,
+          "male_masculine": 1,
+          "female_feminine": 0,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "internacia": 27
+        },
+        "variant": {
+          "": 27
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 3250212,
+      "checksum": "20fdd3bef9f8b1cdcc1c0a3ca86a7c112ac42299d292b8cda25051505d29c456",
+      "generated_at": "2026-12-09T21:39:18.329Z"
+    },
+    "es": {
+      "locale": "es",
+      "clips": 28,
+      "users": 4,
+      "questions": {
+        "total": 126,
+        "validated": 60,
+        "invalidated": 0,
+        "other": 66,
+        "has_audio": 125,
+        "avg_recordings_per_question": 0.22
+      },
+      "audios": {
+        "total": 28,
+        "transcribed_validated": 0,
+        "transcribed_pending": 1,
+        "not_transcribed": 27
+      },
+      "transcriptions": {
+        "total": 1,
+        "validated": 0,
+        "not_yet_validated": 1,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 615492,
+        "total_hrs": 0.17,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 21982,
+        "min_ms": 5328,
+        "max_ms": 78516,
+        "avg_chars_per_sec": 8.82
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0.6071,
+          "twenties": 0,
+          "thirties": 0.3571,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 0.0357,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.9643,
+          "male_masculine": 0,
+          "female_feminine": 0.0357,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "americacentral": 0,
+          "andino": 0,
+          "canario": 0,
+          "caribe": 0,
+          "centrosurpeninsular": 0,
+          "chileno": 0,
+          "filipinas": 0,
+          "mexicano": 0,
+          "nortepeninsular": 0,
+          "rioplatense": 23,
+          "surpeninsular": 0,
+          "user_defined": 11
+        },
+        "variant": {
+          "": 28
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 3640758,
+      "checksum": "69e6a30120616d7d6686f766e213b38efafeb5fea0bda8d94de80565fab8f105",
+      "generated_at": "2026-12-09T21:38:04.564Z"
+    },
+    "fr": {
+      "locale": "fr",
+      "clips": 69,
+      "users": 14,
+      "questions": {
+        "total": 155,
+        "validated": 56,
+        "invalidated": 1,
+        "other": 98,
+        "has_audio": 153,
+        "avg_recordings_per_question": 0.45
+      },
+      "audios": {
+        "total": 69,
+        "transcribed_validated": 1,
+        "transcribed_pending": 7,
+        "not_transcribed": 61
+      },
+      "transcriptions": {
+        "total": 8,
+        "validated": 1,
+        "not_yet_validated": 7,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 874008,
+        "total_hrs": 0.24,
+        "validated_ms": 3924,
+        "validated_hrs": 0,
+        "avg_ms": 12667,
+        "min_ms": 3312,
+        "max_ms": 67428,
+        "avg_chars_per_sec": 8.27
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0.029,
+          "twenties": 0.0435,
+          "thirties": 0.5797,
+          "fourties": 0.058,
+          "fifties": 0.0435,
+          "sixties": 0.2174,
+          "seventies": 0.029,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.8551,
+          "male_masculine": 0.1159,
+          "female_feminine": 0.029,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "algeria": 0,
+          "belgium": 2,
+          "benin": 0,
+          "cameroon": 2,
+          "canada": 1,
+          "central_african_republic": 0,
+          "comoros": 0,
+          "congo_kinshasa": 0,
+          "cote_d_ivoire": 1,
+          "cyprus": 0,
+          "djibouti": 0,
+          "equatorial_guinea": 0,
+          "fr-metro-east": 0,
+          "fr-metro-north": 0,
+          "fr-metro-south": 0,
+          "fr-metro-west": 0,
+          "french_guiana": 0,
+          "french_polynesia": 0,
+          "germany": 0,
+          "guadeloupe": 0,
+          "haiti": 0,
+          "italy": 0,
+          "luxembourg": 0,
+          "madagascar": 0,
+          "mali": 0,
+          "martinique": 0,
+          "mauritania": 0,
+          "mauritius": 0,
+          "mayotte": 0,
+          "monaco": 0,
+          "morocco": 0,
+          "netherlands": 0,
+          "new_caledonia": 0,
+          "niger": 0,
+          "reunion": 0,
+          "romania": 0,
+          "senegal": 0,
+          "seychelles": 0,
+          "st_barthelemy": 0,
+          "st_martin": 0,
+          "st_pierre_et_miquelon": 0,
+          "switzerland": 39,
+          "syria": 0,
+          "togo": 0,
+          "tunisia": 0,
+          "united_kingdom": 0,
+          "united_states": 0,
+          "vanuatu": 0,
+          "wallis_et_futuna": 0,
+          "user_defined": 4,
+          "": 24
+        },
+        "variant": {
+          "fr-asia": 0,
+          "fr-droum": 0,
+          "fr-europe": 41,
+          "fr-metro": 11,
+          "fr-nafrica": 0,
+          "fr-namerica": 1,
+          "fr-safrica": 0,
+          "fr-samerica": 0,
+          "": 16
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 5106535,
+      "checksum": "c96481e23e25bf11fa08f0d503e2eb5410f0e254bf9cd393ef3bb2ecfee88c61",
+      "generated_at": "2026-12-09T21:37:23.851Z"
+    },
+    "gl": {
+      "locale": "gl",
+      "clips": 86,
+      "users": 3,
+      "questions": {
+        "total": 311,
+        "validated": 41,
+        "invalidated": 1,
+        "other": 269,
+        "has_audio": 310,
+        "avg_recordings_per_question": 0.28
+      },
+      "audios": {
+        "total": 86,
+        "transcribed_validated": 0,
+        "transcribed_pending": 0,
+        "not_transcribed": 86
+      },
+      "transcriptions": {
+        "total": 0,
+        "validated": 0,
+        "not_yet_validated": 0,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 742500,
+        "total_hrs": 0.2,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 8634,
+        "min_ms": 3312,
+        "max_ms": 35136,
+        "avg_chars_per_sec": 0
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0.0349,
+          "teens": 0,
+          "twenties": 0.9651,
+          "thirties": 0,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0,
+          "male_masculine": 0,
+          "female_feminine": 1,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "atlantico": 0,
+          "central": 1,
+          "neofalante": 0,
+          "normativo": 0,
+          "oriental": 0,
+          "": 85
+        },
+        "variant": {
+          "": 86
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 4388971,
+      "checksum": "58dd8ac7a9f9a7a866743250d6222cc6eb4d38ce8461d9ee1a7b71fd211274cb",
+      "generated_at": "2026-12-09T21:38:13.377Z"
+    },
+    "gsw": {
+      "locale": "gsw",
+      "clips": 67,
+      "users": 10,
+      "questions": {
+        "total": 76,
+        "validated": 13,
+        "invalidated": 0,
+        "other": 63,
+        "has_audio": 74,
+        "avg_recordings_per_question": 0.91
+      },
+      "audios": {
+        "total": 67,
+        "transcribed_validated": 0,
+        "transcribed_pending": 40,
+        "not_transcribed": 27
+      },
+      "transcriptions": {
+        "total": 40,
+        "validated": 0,
+        "not_yet_validated": 40,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 1368684,
+        "total_hrs": 0.38,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 20428,
+        "min_ms": 3420,
+        "max_ms": 124164,
+        "avg_chars_per_sec": 7.24
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0.0149,
+          "thirties": 0.1791,
+          "fourties": 0.0896,
+          "fifties": 0.2836,
+          "sixties": 0.3134,
+          "seventies": 0.1045,
+          "eighties": 0.0149,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.6567,
+          "male_masculine": 0,
+          "female_feminine": 0.3433,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "user_defined": 11,
+          "": 56
+        },
+        "variant": {
+          "gsw-FR-hochalem": 0,
+          "gsw-FR-nordalem": 39,
+          "gsw-FR-rhinfran": 0,
+          "gsw-FR-sudnalem": 5,
+          "gsw-FR-sudrfran": 0,
+          "": 23
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 7902999,
+      "checksum": "518cc319afaa21ef4bef143d94c218011ae9d8118ec6547e88132e120e474bcd",
+      "generated_at": "2026-12-09T21:37:59.435Z"
+    },
+    "gya": {
+      "locale": "gya",
+      "clips": 172,
+      "users": 6,
+      "questions": {
+        "total": 65,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 65,
+        "has_audio": 65,
+        "avg_recordings_per_question": 2.65
+      },
+      "audios": {
+        "total": 172,
+        "transcribed_validated": 2,
+        "transcribed_pending": 0,
+        "not_transcribed": 170
+      },
+      "transcriptions": {
+        "total": 2,
+        "validated": 2,
+        "not_yet_validated": 0,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 3646980,
+        "total_hrs": 1.01,
+        "validated_ms": 52416,
+        "validated_hrs": 0.01,
+        "avg_ms": 21203,
+        "min_ms": 3960,
+        "max_ms": 83736,
+        "avg_chars_per_sec": 5.99
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0,
+          "thirties": 0.5872,
+          "fourties": 0.4128,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.8256,
+          "male_masculine": 0,
+          "female_feminine": 0.1744,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "gya-doforo": 30,
+          "gya-meiganga": 1,
+          "user_defined": 29,
+          "": 113
+        },
+        "variant": {
+          "gya-bodoe": 0,
+          "gya-bogui": 0,
+          "gya-bokpan": 0,
+          "gya-bonina": 0,
+          "gya-boyaa": 0,
+          "gya-yaayuwee": 1,
+          "": 171
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 20276266,
+      "checksum": "b6ac9418a3d22129c1ea405bf16455b1a102e4b5826f40234666c069dfb8936d",
+      "generated_at": "2026-12-09T21:40:29.210Z"
+    },
+    "hu": {
+      "locale": "hu",
+      "clips": 77,
+      "users": 2,
+      "questions": {
+        "total": 81,
+        "validated": 5,
+        "invalidated": 0,
+        "other": 76,
+        "has_audio": 75,
+        "avg_recordings_per_question": 1.03
+      },
+      "audios": {
+        "total": 77,
+        "transcribed_validated": 0,
+        "transcribed_pending": 2,
+        "not_transcribed": 75
+      },
+      "transcriptions": {
+        "total": 2,
+        "validated": 0,
+        "not_yet_validated": 2,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 859248,
+        "total_hrs": 0.23,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 11159,
+        "min_ms": 3240,
+        "max_ms": 48708,
+        "avg_chars_per_sec": 8.48
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0,
+          "thirties": 0.026,
+          "fourties": 0,
+          "fifties": 0.974,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.026,
+          "male_masculine": 0,
+          "female_feminine": 0.974,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "user_defined": 77
+        },
+        "variant": {
+          "": 77
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 4105461,
+      "checksum": "dd84d02e7e1f374075486618511ecdedb0d6a3adf9a88fb6af8ebdbd506a34ac",
+      "generated_at": "2026-12-09T21:39:26.250Z"
+    },
+    "ig": {
+      "locale": "ig",
+      "clips": 156,
+      "users": 5,
+      "questions": {
+        "total": 60,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 60,
+        "has_audio": 60,
+        "avg_recordings_per_question": 2.6
+      },
+      "audios": {
+        "total": 156,
+        "transcribed_validated": 15,
+        "transcribed_pending": 60,
+        "not_transcribed": 81
+      },
+      "transcriptions": {
+        "total": 75,
+        "validated": 15,
+        "not_yet_validated": 60,
+        "edited": 21,
+        "edited_pct": 28
+      },
+      "duration": {
+        "total_ms": 6104880,
+        "total_hrs": 1.69,
+        "validated_ms": 322740,
+        "validated_hrs": 0.08,
+        "avg_ms": 39134,
+        "min_ms": 5148,
+        "max_ms": 258696,
+        "avg_chars_per_sec": 6.55
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0.0064,
+          "teens": 0,
+          "twenties": 0.8846,
+          "thirties": 0.109,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.3654,
+          "male_masculine": 0,
+          "female_feminine": 0.6346,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "": 156
+        },
+        "variant": {
+          "ig-abaka": 0,
+          "ig-cntrl": 58,
+          "ig-enuani": 0,
+          "ig-ikwere": 0,
+          "ig-nsuka": 0,
+          "ig-olungwa": 0,
+          "ig-onicha": 0,
+          "ig-owere": 0,
+          "ig-stand": 52,
+          "ig-waawa": 0,
+          "": 46
+        }
+      },
+      "reported": {
+        "clips": 1,
+        "reasons": {
+          "different_language": 1
+        }
+      },
+      "size": 35643261,
+      "checksum": "1869e3883bf353427065c0157c5abfac500f57f1a0ae600e9c1e5aec841d8308",
+      "generated_at": "2026-12-09T21:40:44.213Z"
+    },
+    "jv": {
+      "locale": "jv",
+      "clips": 71,
+      "users": 1,
+      "questions": {
+        "total": 315,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 315,
+        "has_audio": 212,
+        "avg_recordings_per_question": 0.33
+      },
+      "audios": {
+        "total": 71,
+        "transcribed_validated": 0,
+        "transcribed_pending": 3,
+        "not_transcribed": 68
+      },
+      "transcriptions": {
+        "total": 3,
+        "validated": 0,
+        "not_yet_validated": 3,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 467532,
+        "total_hrs": 0.12,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 6585,
+        "min_ms": 3096,
+        "max_ms": 18648,
+        "avg_chars_per_sec": 4.78
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0,
+          "thirties": 0,
+          "fourties": 1,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0,
+          "male_masculine": 0,
+          "female_feminine": 1,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "": 71
+        },
+        "variant": {
+          "jv-kulon": 0,
+          "jv-tengah": 0,
+          "jv-timur": 0,
+          "": 71
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 2468287,
+      "checksum": "11ef889435b17bdd3ff18f8a07ac10899098746ce182f34f9f00e8674d4781a4",
+      "generated_at": "2026-12-09T21:39:36.281Z"
+    },
+    "kbd": {
+      "locale": "kbd",
+      "clips": 5,
+      "users": 3,
+      "questions": {
+        "total": 155,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 155,
+        "has_audio": 155,
+        "avg_recordings_per_question": 0.03
+      },
+      "audios": {
+        "total": 5,
+        "transcribed_validated": 0,
+        "transcribed_pending": 0,
+        "not_transcribed": 5
+      },
+      "transcriptions": {
+        "total": 0,
+        "validated": 0,
+        "not_yet_validated": 0,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 98892,
+        "total_hrs": 0.02,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 19778,
+        "min_ms": 10836,
+        "max_ms": 33228,
+        "avg_chars_per_sec": 0
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0.4,
+          "thirties": 0.4,
+          "fourties": 0.2,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.4,
+          "male_masculine": 0.2,
+          "female_feminine": 0.4,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "bakhsan": 0,
+          "besleney": 0,
+          "kuban": 0,
+          "kuban_zelenchuk": 0,
+          "malka": 0,
+          "mozdok": 0,
+          "terek": 2,
+          "": 3
+        },
+        "variant": {
+          "kbd-Cyrl": 5,
+          "kbd-Cyrl-JOR": 0,
+          "kbd-Cyrl-SY": 0,
+          "kbd-Cyrl-TR": 0,
+          "kbd-Latn-TR-t-kbd-cyrl": 0,
+          "kbd-RU": 0
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 559091,
+      "checksum": "cbf47731cc0513b36b0a3ff3c4dd19c8e14dfb9f1c6df48bd5dbaad39afbf380",
+      "generated_at": "2026-12-09T21:37:33.648Z"
+    },
+    "kpo": {
+      "locale": "kpo",
+      "clips": 6,
+      "users": 1,
+      "questions": {
+        "total": 60,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 60,
+        "has_audio": 6,
+        "avg_recordings_per_question": 1
+      },
+      "audios": {
+        "total": 6,
+        "transcribed_validated": 0,
+        "transcribed_pending": 0,
+        "not_transcribed": 6
+      },
+      "transcriptions": {
+        "total": 0,
+        "validated": 0,
+        "not_yet_validated": 0,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 64908,
+        "total_hrs": 0.01,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 10818,
+        "min_ms": 6516,
+        "max_ms": 22140,
+        "avg_chars_per_sec": 0
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0,
+          "thirties": 0,
+          "fourties": 1,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 1,
+          "male_masculine": 0,
+          "female_feminine": 0,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "": 6
+        },
+        "variant": {
+          "": 6
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 383953,
+      "checksum": "cd14388cf0c4df75b62a623e89363bfc0c5657e213acd260afd598e1168e7934",
+      "generated_at": "2026-12-09T21:40:54.533Z"
+    },
+    "lij": {
+      "locale": "lij",
+      "clips": 4,
+      "users": 2,
+      "questions": {
+        "total": 169,
+        "validated": 2,
+        "invalidated": 0,
+        "other": 167,
+        "has_audio": 165,
+        "avg_recordings_per_question": 0.02
+      },
+      "audios": {
+        "total": 4,
+        "transcribed_validated": 0,
+        "transcribed_pending": 3,
+        "not_transcribed": 1
+      },
+      "transcriptions": {
+        "total": 3,
+        "validated": 0,
+        "not_yet_validated": 3,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 87408,
+        "total_hrs": 0.02,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 21852,
+        "min_ms": 14256,
+        "max_ms": 27648,
+        "avg_chars_per_sec": 9.41
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0,
+          "thirties": 1,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0,
+          "male_masculine": 1,
+          "female_feminine": 0,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "user_defined": 1,
+          "": 3
+        },
+        "variant": {
+          "": 4
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 520130,
+      "checksum": "47209dba5048eb72cc49053b440f9b06f3dfbedd4994b09f19ff63f0ba68b8ef",
+      "generated_at": "2026-12-09T21:37:43.566Z"
+    },
+    "lv": {
+      "locale": "lv",
+      "clips": 4,
+      "users": 3,
+      "questions": {
+        "total": 101,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 101,
+        "has_audio": 53,
+        "avg_recordings_per_question": 0.08
+      },
+      "audios": {
+        "total": 4,
+        "transcribed_validated": 0,
+        "transcribed_pending": 2,
+        "not_transcribed": 2
+      },
+      "transcriptions": {
+        "total": 2,
+        "validated": 0,
+        "not_yet_validated": 2,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 84672,
+        "total_hrs": 0.02,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 21168,
+        "min_ms": 13428,
+        "max_ms": 29592,
+        "avg_chars_per_sec": 7.97
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0,
+          "thirties": 0.25,
+          "fourties": 0.5,
+          "fifties": 0.25,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.25,
+          "male_masculine": 0,
+          "female_feminine": 0.75,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "": 4
+        },
+        "variant": {
+          "": 4
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 503990,
+      "checksum": "b3808912586a6bc218a7b2b84aea6a49a8bc4073f20eb7ef7b20c4c5a426e326",
+      "generated_at": "2026-12-09T21:37:46.112Z"
+    },
+    "mnw": {
+      "locale": "mnw",
+      "clips": 7,
+      "users": 1,
+      "questions": {
+        "total": 73,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 73,
+        "has_audio": 16,
+        "avg_recordings_per_question": 0.44
+      },
+      "audios": {
+        "total": 7,
+        "transcribed_validated": 0,
+        "transcribed_pending": 3,
+        "not_transcribed": 4
+      },
+      "transcriptions": {
+        "total": 3,
+        "validated": 0,
+        "not_yet_validated": 3,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 28836,
+        "total_hrs": 0,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 4119,
+        "min_ms": 2808,
+        "max_ms": 6588,
+        "avg_chars_per_sec": 6.94
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0,
+          "thirties": 1,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 1,
+          "male_masculine": 0,
+          "female_feminine": 0,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "": 7
+        },
+        "variant": {
+          "": 7
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 170474,
+      "checksum": "1b53c48b23243fd0bf1d738e64921d3f3ea6e61f3570c1c3221582a46ef2ec8c",
+      "generated_at": "2026-12-09T21:39:39.496Z"
+    },
+    "ms-MY": {
+      "locale": "ms-MY",
+      "clips": 10,
+      "users": 3,
+      "questions": {
+        "total": 120,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 120,
+        "has_audio": 119,
+        "avg_recordings_per_question": 0.08
+      },
+      "audios": {
+        "total": 10,
+        "transcribed_validated": 0,
+        "transcribed_pending": 3,
+        "not_transcribed": 7
+      },
+      "transcriptions": {
+        "total": 3,
+        "validated": 0,
+        "not_yet_validated": 3,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 127080,
+        "total_hrs": 0.03,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 12708,
+        "min_ms": 3456,
+        "max_ms": 28260,
+        "avg_chars_per_sec": 7.23
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0.1,
+          "teens": 0,
+          "twenties": 0.2,
+          "thirties": 0,
+          "fourties": 0,
+          "fifties": 0.7,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.7,
+          "male_masculine": 0,
+          "female_feminine": 0.1,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0.2
+        },
+        "accent": {
+          "": 10
+        },
+        "variant": {
+          "": 10
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 740690,
+      "checksum": "19705c5338275ebe5fab8bba9a058416a0c50a67836ef4f486b61789428109e7",
+      "generated_at": "2026-12-09T21:37:16.323Z"
+    },
+    "nl": {
+      "locale": "nl",
+      "clips": 57,
+      "users": 4,
+      "questions": {
+        "total": 98,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 98,
+        "has_audio": 85,
+        "avg_recordings_per_question": 0.67
+      },
+      "audios": {
+        "total": 57,
+        "transcribed_validated": 0,
+        "transcribed_pending": 6,
+        "not_transcribed": 51
+      },
+      "transcriptions": {
+        "total": 6,
+        "validated": 0,
+        "not_yet_validated": 6,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 1941516,
+        "total_hrs": 0.53,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 34062,
+        "min_ms": 5292,
+        "max_ms": 99036,
+        "avg_chars_per_sec": 11.02
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0,
+          "thirties": 0.7544,
+          "fourties": 0,
+          "fifties": 0.2456,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.7544,
+          "male_masculine": 0.0702,
+          "female_feminine": 0.0175,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0.1579,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "aruba": 0,
+          "belgium": 0,
+          "curacao": 0,
+          "france": 0,
+          "germany": 0,
+          "indonesia": 0,
+          "namibia": 0,
+          "netherlands": 48,
+          "sint_maarten": 0,
+          "south_africa": 0,
+          "suriname": 0,
+          "user_defined": 43,
+          "": 9
+        },
+        "variant": {
+          "": 57
+        }
+      },
+      "reported": {
+        "clips": 1,
+        "reasons": {
+          "different_language": 1
+        }
+      },
+      "size": 11493187,
+      "checksum": "8287dd239aa475dbdeb661bae8763fc44e4a30d1dc171e771af505b71320d7ac",
+      "generated_at": "2026-12-09T21:39:12.948Z"
+    },
+    "ps": {
+      "locale": "ps",
+      "clips": 16,
+      "users": 9,
+      "questions": {
+        "total": 191,
+        "validated": 51,
+        "invalidated": 6,
+        "other": 134,
+        "has_audio": 182,
+        "avg_recordings_per_question": 0.09
+      },
+      "audios": {
+        "total": 16,
+        "transcribed_validated": 3,
+        "transcribed_pending": 9,
+        "not_transcribed": 4
+      },
+      "transcriptions": {
+        "total": 12,
+        "validated": 3,
+        "not_yet_validated": 9,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 559512,
+        "total_hrs": 0.15,
+        "validated_ms": 26460,
+        "validated_hrs": 0,
+        "avg_ms": 34970,
+        "min_ms": 4068,
+        "max_ms": 312480,
+        "avg_chars_per_sec": 7.17
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0.0625,
+          "teens": 0,
+          "twenties": 0.75,
+          "thirties": 0.0625,
+          "fourties": 0,
+          "fifties": 0.125,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.8125,
+          "male_masculine": 0,
+          "female_feminine": 0.1875,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "user_defined": 1,
+          "": 15
+        },
+        "variant": {
+          "": 16
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 3259575,
+      "checksum": "4671a73de480d4c64a4eb03fc7fe6fc4ec2edb2a766651c00d64c8cc3bd1886f",
+      "generated_at": "2026-12-09T21:39:06.188Z"
+    },
+    "pt-BR": {
+      "locale": "pt-BR",
+      "clips": 22,
+      "users": 6,
+      "questions": {
+        "total": 71,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 71,
+        "has_audio": 20,
+        "avg_recordings_per_question": 1.1
+      },
+      "audios": {
+        "total": 22,
+        "transcribed_validated": 7,
+        "transcribed_pending": 0,
+        "not_transcribed": 15
+      },
+      "transcriptions": {
+        "total": 7,
+        "validated": 7,
+        "not_yet_validated": 0,
+        "edited": 1,
+        "edited_pct": 14.29
+      },
+      "duration": {
+        "total_ms": 262188,
+        "total_hrs": 0.07,
+        "validated_ms": 65880,
+        "validated_hrs": 0.01,
+        "avg_ms": 11918,
+        "min_ms": 2916,
+        "max_ms": 35676,
+        "avg_chars_per_sec": 7.59
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0.0455,
+          "thirties": 0.4545,
+          "fourties": 0.5,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.6364,
+          "male_masculine": 0.3182,
+          "female_feminine": 0.0455,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "": 22
+        },
+        "variant": {
+          "": 22
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 1542194,
+      "checksum": "9d3e4c431f2becfc1604b257ed0bb51e12663240c69c3fe19e1c46c889889d91",
+      "generated_at": "2026-12-09T21:40:15.011Z"
+    },
+    "ru": {
+      "locale": "ru",
+      "clips": 104,
+      "users": 6,
+      "questions": {
+        "total": 812,
+        "validated": 734,
+        "invalidated": 1,
+        "other": 77,
+        "has_audio": 486,
+        "avg_recordings_per_question": 0.21
+      },
+      "audios": {
+        "total": 104,
+        "transcribed_validated": 10,
+        "transcribed_pending": 73,
+        "not_transcribed": 21
+      },
+      "transcriptions": {
+        "total": 83,
+        "validated": 10,
+        "not_yet_validated": 73,
+        "edited": 16,
+        "edited_pct": 19.28
+      },
+      "duration": {
+        "total_ms": 1233324,
+        "total_hrs": 0.34,
+        "validated_ms": 153540,
+        "validated_hrs": 0.04,
+        "avg_ms": 11859,
+        "min_ms": 3276,
+        "max_ms": 73908,
+        "avg_chars_per_sec": 5.73
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0.1346,
+          "thirties": 0.1731,
+          "fourties": 0,
+          "fifties": 0.6923,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.875,
+          "male_masculine": 0.125,
+          "female_feminine": 0,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "user_defined": 17,
+          "": 87
+        },
+        "variant": {
+          "": 104
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 7109955,
+      "checksum": "c4688389ed314be3ac8e378c499e40320e7c63f332757127279c70442201f23a",
+      "generated_at": "2026-12-09T21:38:44.207Z"
+    },
+    "seh": {
+      "locale": "seh",
+      "clips": 75,
+      "users": 3,
+      "questions": {
+        "total": 60,
+        "validated": 1,
+        "invalidated": 1,
+        "other": 58,
+        "has_audio": 58,
+        "avg_recordings_per_question": 1.29
+      },
+      "audios": {
+        "total": 75,
+        "transcribed_validated": 0,
+        "transcribed_pending": 0,
+        "not_transcribed": 75
+      },
+      "transcriptions": {
+        "total": 0,
+        "validated": 0,
+        "not_yet_validated": 0,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 2710656,
+        "total_hrs": 0.75,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 36142,
+        "min_ms": 7740,
+        "max_ms": 164268,
+        "avg_chars_per_sec": 0
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0.7867,
+          "thirties": 0,
+          "fourties": 0.2133,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 1,
+          "male_masculine": 0,
+          "female_feminine": 0,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "": 75
+        },
+        "variant": {
+          "": 75
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 14689263,
+      "checksum": "830cce8575456beba76d05bb1785c36d08e3f419ab44b9ff46f9bc6c5952b97e",
+      "generated_at": "2026-12-09T21:38:53.083Z"
+    },
+    "shi": {
+      "locale": "shi",
+      "clips": 5,
+      "users": 1,
+      "questions": {
+        "total": 62,
+        "validated": 1,
+        "invalidated": 0,
+        "other": 61,
+        "has_audio": 60,
+        "avg_recordings_per_question": 0.08
+      },
+      "audios": {
+        "total": 5,
+        "transcribed_validated": 0,
+        "transcribed_pending": 0,
+        "not_transcribed": 5
+      },
+      "transcriptions": {
+        "total": 0,
+        "validated": 0,
+        "not_yet_validated": 0,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 183024,
+        "total_hrs": 0.05,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 36605,
+        "min_ms": 20232,
+        "max_ms": 56448,
+        "avg_chars_per_sec": 0
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 1,
+          "thirties": 0,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 1,
+          "male_masculine": 0,
+          "female_feminine": 0,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "": 5
+        },
+        "variant": {
+          "": 5
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 1082274,
+      "checksum": "e1bbe3d81a3b88a39426daf522739a982edf6477aa769de706a5dcd329372506",
+      "generated_at": "2026-12-09T21:39:02.751Z"
+    },
+    "shn": {
+      "locale": "shn",
+      "clips": 43,
+      "users": 1,
+      "questions": {
+        "total": 60,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 60,
+        "has_audio": 43,
+        "avg_recordings_per_question": 1
+      },
+      "audios": {
+        "total": 43,
+        "transcribed_validated": 17,
+        "transcribed_pending": 22,
+        "not_transcribed": 4
+      },
+      "transcriptions": {
+        "total": 39,
+        "validated": 17,
+        "not_yet_validated": 22,
+        "edited": 4,
+        "edited_pct": 10.26
+      },
+      "duration": {
+        "total_ms": 328716,
+        "total_hrs": 0.09,
+        "validated_ms": 126684,
+        "validated_hrs": 0.03,
+        "avg_ms": 7645,
+        "min_ms": 5112,
+        "max_ms": 10908,
+        "avg_chars_per_sec": 8.44
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 1,
+          "thirties": 0,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 1,
+          "male_masculine": 0,
+          "female_feminine": 0,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "": 43
+        },
+        "variant": {
+          "": 43
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 1951695,
+      "checksum": "aeeae4ef72a41e5a170c736b8033e4fe1d3c79d411404e846151b3cc6340b5ad",
+      "generated_at": "2026-12-09T21:40:11.007Z"
+    },
+    "si": {
+      "locale": "si",
+      "clips": 1,
+      "users": 1,
+      "questions": {
+        "total": 60,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 60,
+        "has_audio": 59,
+        "avg_recordings_per_question": 0.02
+      },
+      "audios": {
+        "total": 1,
+        "transcribed_validated": 0,
+        "transcribed_pending": 1,
+        "not_transcribed": 0
+      },
+      "transcriptions": {
+        "total": 1,
+        "validated": 0,
+        "not_yet_validated": 1,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 30384,
+        "total_hrs": 0,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 30384,
+        "min_ms": 30384,
+        "max_ms": 30384,
+        "avg_chars_per_sec": 8.33
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0,
+          "thirties": 0,
+          "fourties": 0,
+          "fifties": 1,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0,
+          "male_masculine": 0,
+          "female_feminine": 0,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 1
+        },
+        "accent": {
+          "": 1
+        },
+        "variant": {
+          "": 1
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 179646,
+      "checksum": "d5821018d787d3fa3601ce0754763619cba290ab8d69bb238d7e294b2d818be1",
+      "generated_at": "2026-12-09T21:39:29.268Z"
+    },
+    "sw": {
+      "locale": "sw",
+      "clips": 22,
+      "users": 3,
+      "questions": {
+        "total": 60,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 60,
+        "has_audio": 28,
+        "avg_recordings_per_question": 0.79
+      },
+      "audios": {
+        "total": 22,
+        "transcribed_validated": 0,
+        "transcribed_pending": 3,
+        "not_transcribed": 19
+      },
+      "transcriptions": {
+        "total": 3,
+        "validated": 0,
+        "not_yet_validated": 3,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 1351980,
+        "total_hrs": 0.37,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 61454,
+        "min_ms": 8460,
+        "max_ms": 143496,
+        "avg_chars_per_sec": 8.1
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0.5909,
+          "thirties": 0.0909,
+          "fourties": 0.3182,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.3182,
+          "male_masculine": 0,
+          "female_feminine": 0.5909,
+          "intersex": 0,
+          "transgender": 0.0909,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "user_defined": 27,
+          "": 2
+        },
+        "variant": {
+          "sw-barake": 0,
+          "sw-baratz": 20,
+          "sw-katanga": 0,
+          "sw-kibajuni": 0,
+          "sw-kikae": 0,
+          "sw-kimrima": 0,
+          "sw-kimvita": 0,
+          "sw-kingwana": 0,
+          "sw-kipemba": 0,
+          "sw-kiunguja": 0,
+          "sw-sanifu": 0,
+          "": 2
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 7796184,
+      "checksum": "54b51c85abb992ccad0fa647885b437633bf798b90254b78312fefbbf1506976",
+      "generated_at": "2026-12-09T21:39:58.984Z"
+    },
+    "swb": {
+      "locale": "swb",
+      "clips": 28,
+      "users": 5,
+      "questions": {
+        "total": 60,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 60,
+        "has_audio": 34,
+        "avg_recordings_per_question": 0.82
+      },
+      "audios": {
+        "total": 28,
+        "transcribed_validated": 0,
+        "transcribed_pending": 10,
+        "not_transcribed": 18
+      },
+      "transcriptions": {
+        "total": 10,
+        "validated": 0,
+        "not_yet_validated": 10,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 3079008,
+        "total_hrs": 0.85,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 109965,
+        "min_ms": 9036,
+        "max_ms": 311796,
+        "avg_chars_per_sec": 6.59
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0.5357,
+          "thirties": 0.4643,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.6786,
+          "male_masculine": 0,
+          "female_feminine": 0.3214,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "": 28
+        },
+        "variant": {
+          "": 28
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 18273718,
+      "checksum": "78aea896f275c71f5f8b0e45af1884b624edf44f8a2493bddbc07879ab4ee442",
+      "generated_at": "2026-12-09T21:39:44.128Z"
+    },
+    "th": {
+      "locale": "th",
+      "clips": 49,
+      "users": 4,
+      "questions": {
+        "total": 62,
+        "validated": 1,
+        "invalidated": 0,
+        "other": 61,
+        "has_audio": 42,
+        "avg_recordings_per_question": 1.17
+      },
+      "audios": {
+        "total": 49,
+        "transcribed_validated": 4,
+        "transcribed_pending": 45,
+        "not_transcribed": 0
+      },
+      "transcriptions": {
+        "total": 49,
+        "validated": 4,
+        "not_yet_validated": 45,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 364572,
+        "total_hrs": 0.1,
+        "validated_ms": 33804,
+        "validated_hrs": 0,
+        "avg_ms": 7440,
+        "min_ms": 2016,
+        "max_ms": 22716,
+        "avg_chars_per_sec": 8.57
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0.1429,
+          "thirties": 0.8571,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.0612,
+          "male_masculine": 0.1429,
+          "female_feminine": 0.7959,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "user_defined": 3,
+          "": 46
+        },
+        "variant": {
+          "": 49
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 2103365,
+      "checksum": "b5b387d2d83ef73d9cfd64631506e44f7ba1630172ea7dc6e40b6c09dd98e0b6",
+      "generated_at": "2026-12-09T21:38:59.809Z"
+    },
+    "tr": {
+      "locale": "tr",
+      "clips": 4,
+      "users": 3,
+      "questions": {
+        "total": 142,
+        "validated": 2,
+        "invalidated": 0,
+        "other": 140,
+        "has_audio": 46,
+        "avg_recordings_per_question": 0.09
+      },
+      "audios": {
+        "total": 4,
+        "transcribed_validated": 3,
+        "transcribed_pending": 1,
+        "not_transcribed": 0
+      },
+      "transcriptions": {
+        "total": 4,
+        "validated": 3,
+        "not_yet_validated": 1,
+        "edited": 2,
+        "edited_pct": 50
+      },
+      "duration": {
+        "total_ms": 64728,
+        "total_hrs": 0.01,
+        "validated_ms": 58896,
+        "validated_hrs": 0.01,
+        "avg_ms": 16182,
+        "min_ms": 5580,
+        "max_ms": 27936,
+        "avg_chars_per_sec": 18.91
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0.25,
+          "teens": 0,
+          "twenties": 0,
+          "thirties": 0,
+          "fourties": 0,
+          "fifties": 0.25,
+          "sixties": 0.5,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.5,
+          "male_masculine": 0.5,
+          "female_feminine": 0,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "user_defined": 2,
+          "": 2
+        },
+        "variant": {
+          "": 4
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 385552,
+      "checksum": "3ca833c2afb7e96d9c36edd48e34df178c0fce8dd4b455b5760bf48fef416b30",
+      "generated_at": "2026-12-09T21:37:27.089Z"
+    },
+    "ts-MZ": {
+      "locale": "ts-MZ",
+      "clips": 28,
+      "users": 1,
+      "questions": {
+        "total": 72,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 72,
+        "has_audio": 28,
+        "avg_recordings_per_question": 1
+      },
+      "audios": {
+        "total": 28,
+        "transcribed_validated": 0,
+        "transcribed_pending": 1,
+        "not_transcribed": 27
+      },
+      "transcriptions": {
+        "total": 1,
+        "validated": 0,
+        "not_yet_validated": 1,
+        "edited": 0,
+        "edited_pct": 0
+      },
+      "duration": {
+        "total_ms": 595872,
+        "total_hrs": 0.16,
+        "validated_ms": 0,
+        "validated_hrs": 0,
+        "avg_ms": 21281,
+        "min_ms": 6768,
+        "max_ms": 47160,
+        "avg_chars_per_sec": 10.93
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0,
+          "thirties": 1,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 1,
+          "male_masculine": 0,
+          "female_feminine": 0,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "": 28
+        },
+        "variant": {
+          "": 28
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 3535028,
+      "checksum": "26de2a4f2076dd0d2bb74660ab5a2439bcda4ee1c8be024738e4c2f7e68c0283",
+      "generated_at": "2026-12-09T21:40:51.600Z"
+    },
+    "zh-CN": {
+      "locale": "zh-CN",
+      "clips": 51,
+      "users": 3,
+      "questions": {
+        "total": 65,
+        "validated": 0,
+        "invalidated": 0,
+        "other": 65,
+        "has_audio": 49,
+        "avg_recordings_per_question": 1.04
+      },
+      "audios": {
+        "total": 51,
+        "transcribed_validated": 2,
+        "transcribed_pending": 6,
+        "not_transcribed": 43
+      },
+      "transcriptions": {
+        "total": 8,
+        "validated": 2,
+        "not_yet_validated": 6,
+        "edited": 2,
+        "edited_pct": 25
+      },
+      "duration": {
+        "total_ms": 690372,
+        "total_hrs": 0.19,
+        "validated_ms": 12636,
+        "validated_hrs": 0,
+        "avg_ms": 13537,
+        "min_ms": 4284,
+        "max_ms": 30816,
+        "avg_chars_per_sec": 3.52
+      },
+      "buckets": {
+        "train": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "dev": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        },
+        "test": {
+          "clips": 0,
+          "users": 0,
+          "duration_ms": 0,
+          "duration_hrs": 0
+        }
+      },
+      "demographics": {
+        "age": {
+          "": 0,
+          "teens": 0,
+          "twenties": 0.9804,
+          "thirties": 0.0196,
+          "fourties": 0,
+          "fifties": 0,
+          "sixties": 0,
+          "seventies": 0,
+          "eighties": 0,
+          "nineties": 0
+        },
+        "gender": {
+          "": 0.0196,
+          "male_masculine": 0.0196,
+          "female_feminine": 0.9608,
+          "intersex": 0,
+          "transgender": 0,
+          "non-binary": 0,
+          "do_not_wish_to_say": 0
+        },
+        "accent": {
+          "110000": 0,
+          "120000": 0,
+          "130000": 0,
+          "140000": 0,
+          "150000": 0,
+          "210000": 0,
+          "220000": 0,
+          "230000": 49,
+          "310000": 0,
+          "320000": 0,
+          "330000": 0,
+          "340000": 0,
+          "350000": 0,
+          "360000": 0,
+          "370000": 0,
+          "410000": 0,
+          "420000": 0,
+          "430000": 0,
+          "440000": 0,
+          "450000": 0,
+          "460000": 0,
+          "500000": 1,
+          "510000": 0,
+          "520000": 0,
+          "530000": 0,
+          "540000": 0,
+          "610000": 0,
+          "620000": 0,
+          "630000": 0,
+          "640000": 0,
+          "650000": 0,
+          "710000": 0,
+          "810000": 0,
+          "820000": 0,
+          "": 1
+        },
+        "variant": {
+          "": 51
+        }
+      },
+      "reported": {
+        "clips": 0,
+        "reasons": {}
+      },
+      "size": 4094705,
+      "checksum": "2414e463318d8c45a4dbe13c206369b70cc79d9ce6bfbf411df9389598ddfcb8",
+      "generated_at": "2026-12-09T21:40:05.113Z"
+    }
+  },
+  "totalDurationMs": 40881348,
+  "totalValidDurationMs": 2602512,
+  "totalHrs": 11,
+  "totalValidHrs": 1
+}
