@@ -2,19 +2,47 @@
 
 ## Current Release
 
+### [Corpus 28.0](cv-corpus-28.0-2026-12-04.json)
+
+Regularly scheduled dataset release Q4 2026.
+
+- **Date released**: 14 December 2026
+- **Clip cut-off date**: 04 December 2026
+- **Total hours**: 42,540
+- **Total validated hours**: 28,994
+- **Number of languages**: 296
+
+**New languages since last major release**: Shan (`shn`)
+
+#### Data Fixes in Corpus 28.0
+
+Our quality checks of the recent releases found some data issues, now fixed. These affect the statistics here:
+
+- **Votes counted more than once:** since Corpus 8.0, a vote was counted once for every accent the speaker chose, so some clips with too few real votes were released as validated or invalidated. Measured on Corpus 27.0, 303,551 clips (396.7 hours) in 127 languages move from validated to other, so total validated hours are lower than in Corpus 27.0. Most affected (validated hours): Spanish (`es`) 142.6, English (`en`) 66.5, Basque (`eu`) 32.4, Pashto (`ps`) 27.5, Catalan (`ca`) 8.8, Cantonese (`yue`) 7.7, Bengali (`bn`) 6.9, Uyghur (`ug`) 6.3, Persian (`fa`) 5.6, Lithuanian (`lt`) 5.6.
+- **Votes of deleted accounts:** deleting an account deletes its votes, but the clips those votes had decided stayed validated or invalidated on the website and were never offered for review again. The datasets already listed them as other. 346,374 such clips (91% in Pashto) are back in review and can be validated in later releases.
+- **Empty sentences not invalidated:** clips of an empty sentence were released as validated or other; they are now in invalidated (43 clips).
+- **Age and gender in small datasets:** age and gender were not blanked in datasets with fewer than five speakers (11 datasets in Corpus 27.0). They now are.
+- **Sentence domains counted more than once:** a clip could list the same domain several times, and the statistics counted each one (Adyghe: 123,475 domain entries for 64,088 clips in Corpus 27.0). Each domain is now listed and counted once.
+- **Data after the cut-off:** votes, sentences and speakers added after the cut-off date were read. Only data up to the cut-off is now used.
+- **Empty delta datasets:** a language with new votes but no new clips got an empty delta dataset (36 in Corpus 27.0). These are no longer created.
+
+#### Statistics Corrections for Corpus 27.0
+
+- After the Corpus 27.0 release, two Pashto (`ps`) contributor accounts were removed and the Pashto dataset was rebuilt without their recordings. The Corpus 27.0 statistics are updated to match: total hours 42,593 → 42,296, validated hours 29,295 → 29,102 (Pashto: 5,296,373 → 4,802,725 clips). The delta statistics change the same way (204 → 163 hours).
+
+## Past Releases
+
 ### [Corpus 27.0](cv-corpus-27.0-2026-09-11.json)
 
 Regularly scheduled dataset release Q3 2026.
 
 - **Date released**: 16 September 2026
 - **Clip cut-off date**: 11 September 2026
-- **Total hours**: 42,593
-- **Total validated hours**: 29,295
+- **Total hours**: 42,296
+- **Total validated hours**: 29,102
 - **Number of languages**: 295
 
 **New languages since last major release**: Pa'O (`blk`)
-
-## Past Releases
 
 ### [Corpus 26.0](cv-corpus-26.0-2026-06-12.json)
 
