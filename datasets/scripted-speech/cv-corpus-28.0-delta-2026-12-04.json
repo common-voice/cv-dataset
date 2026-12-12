@@ -1,0 +1,4575 @@
+{
+  "locales": {
+    "ab": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 10,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 74484,
+      "reportedSentences": 0,
+      "validatedSentences": 1046833,
+      "unvalidatedSentences": 14,
+      "clips": 10,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 75699888,
+      "checksum": "cd797c05feab9c6a45b6b43339f06c1c684d2d840d8ca2bd4eaae9920d1012ab",
+      "avgDurationSecs": 7.448,
+      "validDurationSecs": 0,
+      "totalHrs": 0.02,
+      "validHrs": 0
+    },
+    "abq": {
+      "buckets": {
+        "dev": 2,
+        "invalidated": 0,
+        "other": 7008,
+        "test": 2,
+        "train": 4,
+        "validated": 8
+      },
+      "duration": 44728236,
+      "reportedSentences": 0,
+      "validatedSentences": 19178,
+      "unvalidatedSentences": 2067,
+      "clips": 7016,
+      "splits": {
+        "accent": {
+          "": 1861
+        },
+        "variant": {
+          "abq-tapanta": 4915,
+          "abq-ashkhara": 5
+        },
+        "age": {
+          "fourties": 0.237,
+          "": 0.1712,
+          "thirties": 0.4892,
+          "twenties": 0.0349,
+          "sixties": 0.0007,
+          "fifties": 0.067
+        },
+        "gender": {
+          "female_feminine": 0.7948,
+          "": 0.2052
+        },
+        "sentence_domain": {
+          "general": 7016
+        }
+      },
+      "users": 51,
+      "size": 254465662,
+      "checksum": "e8f90eaf58e0c46210207bdf0217ae762f5b8779893bd6009e3d0dba48391013",
+      "avgDurationSecs": 6.375,
+      "validDurationSecs": 51.001,
+      "totalHrs": 12.42,
+      "validHrs": 0.01
+    },
+    "ady": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 32,
+        "other": 1315,
+        "test": 73,
+        "train": 178,
+        "validated": 259
+      },
+      "duration": 12795012,
+      "reportedSentences": 0,
+      "validatedSentences": 12671,
+      "unvalidatedSentences": 2779,
+      "clips": 1606,
+      "splits": {
+        "accent": {
+          "abzakh": 548,
+          "bzhedug": 20,
+          "temirgoy": 5,
+          "": 2016
+        },
+        "variant": {
+          "ady-Cyrl": 553,
+          "ady-RU": 1018,
+          "ady-Cyrl-TR": 20,
+          "ady-Latn-TR-t-ady-cyrl": 15
+        },
+        "age": {
+          "thirties": 0.9471,
+          "twenties": 0.0156,
+          "": 0.0218,
+          "fifties": 0.0062,
+          "sixties": 0.0093
+        },
+        "gender": {
+          "female_feminine": 0.9658,
+          "": 0.0342
+        },
+        "sentence_domain": {
+          "general": 1596,
+          "news_current_affairs": 1,
+          "agriculture_food": 1
+        }
+      },
+      "users": 10,
+      "size": 72073541,
+      "checksum": "21df31f6e033096c741391d48c3a286062bbfd4b5063aeeb9fcc1abecdf5ede4",
+      "avgDurationSecs": 7.967,
+      "validDurationSecs": 2063.455,
+      "totalHrs": 3.55,
+      "validHrs": 0.57
+    },
+    "af": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 30,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 192060,
+      "reportedSentences": 0,
+      "validatedSentences": 4826,
+      "unvalidatedSentences": 16541,
+      "clips": 30,
+      "splits": {
+        "accent": {
+          "": 30
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 2722108,
+      "checksum": "64461897e23df1c089f90511c2be16a0824bb8f0b281246e9806fe520fadd425",
+      "avgDurationSecs": 6.402,
+      "validDurationSecs": 0,
+      "totalHrs": 0.05,
+      "validHrs": 0
+    },
+    "am": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 20,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 151056,
+      "reportedSentences": 0,
+      "validatedSentences": 2210,
+      "unvalidatedSentences": 14,
+      "clips": 20,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 4,
+      "size": 1054860,
+      "checksum": "91b234ad25748679fa9e3f4be714b0c909d496294ab1d3dc50b8719d31018fc7",
+      "avgDurationSecs": 7.553,
+      "validDurationSecs": 0,
+      "totalHrs": 0.04,
+      "validHrs": 0
+    },
+    "ar": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 5,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 23724,
+      "reportedSentences": 0,
+      "validatedSentences": 59439,
+      "unvalidatedSentences": 1742128,
+      "clips": 5,
+      "splits": {
+        "accent": {
+          "": 5
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 125081033,
+      "checksum": "2c86ebb03e09e7d7b2a751bad70b66a4551d1675e071eefbae3fe6725108410b",
+      "avgDurationSecs": 4.745,
+      "validDurationSecs": 0,
+      "totalHrs": 0,
+      "validHrs": 0
+    },
+    "as": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 36,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 231264,
+      "reportedSentences": 1,
+      "validatedSentences": 7171,
+      "unvalidatedSentences": 3344,
+      "clips": 36,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "general": 4,
+          "technology_robotics": 3
+        }
+      },
+      "users": 5,
+      "size": 2148892,
+      "checksum": "ad481af014835d5b33cc4797688c7d4bf81ccca8ccc0e569e4ee1853c1eda7ce",
+      "avgDurationSecs": 6.424,
+      "validDurationSecs": 0,
+      "totalHrs": 0.06,
+      "validHrs": 0
+    },
+    "ast": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 134,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 629280,
+      "reportedSentences": 6,
+      "validatedSentences": 1721,
+      "unvalidatedSentences": 253,
+      "clips": 134,
+      "splits": {
+        "accent": {
+          "": 25
+        },
+        "variant": {},
+        "age": {
+          "": 0.3358,
+          "thirties": 0.2164,
+          "twenties": 0.4478
+        },
+        "gender": {
+          "": 0.6642,
+          "female_feminine": 0.3358
+        },
+        "sentence_domain": {}
+      },
+      "users": 14,
+      "size": 3829372,
+      "checksum": "96253189a4972d5e7e5df2b6dbda68854ea9c4162da042071e0e3334c582e5fe",
+      "avgDurationSecs": 4.696,
+      "validDurationSecs": 0,
+      "totalHrs": 0.17,
+      "validHrs": 0
+    },
+    "az": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 100,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 526896,
+      "reportedSentences": 0,
+      "validatedSentences": 93162,
+      "unvalidatedSentences": 1861,
+      "clips": 100,
+      "splits": {
+        "accent": {
+          "": 75
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 3,
+      "size": 9397191,
+      "checksum": "e34dc7a30f2038a16f9c1568359b4246eb3932b9fb19047a5297f347f72ac1b0",
+      "avgDurationSecs": 5.269,
+      "validDurationSecs": 0,
+      "totalHrs": 0.14,
+      "validHrs": 0
+    },
+    "ba": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 134,
+        "test": 0,
+        "train": 6,
+        "validated": 6
+      },
+      "duration": 604152,
+      "reportedSentences": 0,
+      "validatedSentences": 153968,
+      "unvalidatedSentences": 5,
+      "clips": 140,
+      "splits": {
+        "accent": {
+          "": 210
+        },
+        "variant": {},
+        "age": {
+          "": 0.0786,
+          "fourties": 0.0071,
+          "twenties": 0.9143
+        },
+        "gender": {
+          "": 0.5857,
+          "male_masculine": 0.4143
+        },
+        "sentence_domain": {
+          "media_entertainment": 2
+        }
+      },
+      "users": 5,
+      "size": 13855708,
+      "checksum": "75569859bde9426a607ee982d54a8fbcdc25594823b8ae10bb1fd47651fb49ee",
+      "avgDurationSecs": 4.315,
+      "validDurationSecs": 25.892,
+      "totalHrs": 0.16,
+      "validHrs": 0
+    },
+    "be": {
+      "buckets": {
+        "dev": 2,
+        "invalidated": 0,
+        "other": 1766,
+        "test": 3,
+        "train": 6,
+        "validated": 12
+      },
+      "duration": 9854784,
+      "reportedSentences": 0,
+      "validatedSentences": 379580,
+      "unvalidatedSentences": 1899,
+      "clips": 1778,
+      "splits": {
+        "accent": {
+          "": 5
+        },
+        "variant": {},
+        "age": {
+          "": 0.9916,
+          "fourties": 0.0084
+        },
+        "gender": {
+          "": 0.9916,
+          "do_not_wish_to_say": 0.0084
+        },
+        "sentence_domain": {
+          "history_law_government": 18,
+          "news_current_affairs": 2,
+          "technology_robotics": 2,
+          "general": 1
+        }
+      },
+      "users": 12,
+      "size": 83031819,
+      "checksum": "ab4af8c14bdf1b3465b5c6a82a2dbaab12f1acfbdba65857363490ade408615e",
+      "avgDurationSecs": 5.543,
+      "validDurationSecs": 66.511,
+      "totalHrs": 2.73,
+      "validHrs": 0.01
+    },
+    "bn": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 3,
+        "other": 262,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 1554804,
+      "reportedSentences": 1,
+      "validatedSentences": 562908,
+      "unvalidatedSentences": 94107,
+      "clips": 265,
+      "splits": {
+        "accent": {
+          "": 5
+        },
+        "variant": {},
+        "age": {
+          "": 0.117,
+          "teens": 0.2642,
+          "twenties": 0.6189
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 7,
+      "size": 60683099,
+      "checksum": "79fe279de2385e47480a9a57420d7fe24bf9508d01d6a1941d1d244c85c1382e",
+      "avgDurationSecs": 5.867,
+      "validDurationSecs": 0,
+      "totalHrs": 0.43,
+      "validHrs": 0
+    },
+    "br": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 264,
+        "test": 20,
+        "train": 436,
+        "validated": 456
+      },
+      "duration": 2728368,
+      "reportedSentences": 1,
+      "validatedSentences": 49409,
+      "unvalidatedSentences": 4098,
+      "clips": 720,
+      "splits": {
+        "accent": {
+          "gwenedeg": 705,
+          "kerneveg": 5
+        },
+        "variant": {},
+        "age": {
+          "thirties": 0.9722,
+          "sixties": 0.0069,
+          "": 0.0139,
+          "teens": 0.0069
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "general": 714,
+          "finance": 1
+        }
+      },
+      "users": 5,
+      "size": 19061274,
+      "checksum": "04d38245d2c220933ff8dec0f01458e6d11685695f822cea32bd12573da2ed0c",
+      "avgDurationSecs": 3.789,
+      "validDurationSecs": 1727.966,
+      "totalHrs": 0.75,
+      "validHrs": 0.47
+    },
+    "ca": {
+      "buckets": {
+        "dev": 23,
+        "invalidated": 1,
+        "other": 18000,
+        "test": 17,
+        "train": 41,
+        "validated": 81
+      },
+      "duration": 94235688,
+      "reportedSentences": 60,
+      "validatedSentences": 1311073,
+      "unvalidatedSentences": 17108,
+      "clips": 18082,
+      "splits": {
+        "accent": {
+          "learner_es": 10,
+          "central": 531,
+          "valencian": 510,
+          "": 20
+        },
+        "variant": {
+          "ca-central": 13504,
+          "ca-nwestern": 2875,
+          "ca-valencia-northern": 510,
+          "ca-northern": 5
+        },
+        "age": {
+          "fifties": 0.4069,
+          "sixties": 0.4624,
+          "seventies": 0.0527,
+          "fourties": 0.0285,
+          "": 0.0478,
+          "thirties": 0.0014,
+          "teens": 0.0003
+        },
+        "gender": {
+          "female_feminine": 0.1909,
+          "male_masculine": 0.7016,
+          "": 0.1076
+        },
+        "sentence_domain": {
+          "general": 79,
+          "history_law_government": 1,
+          "language_fundamentals": 1,
+          "media_entertainment": 1,
+          "news_current_affairs": 1
+        }
+      },
+      "users": 62,
+      "size": 651058323,
+      "checksum": "34962f146063cfcd918e7657bdb1bcda7242a0053cb8ccd5622fb77e206bbffc",
+      "avgDurationSecs": 5.212,
+      "validDurationSecs": 422.138,
+      "totalHrs": 26.17,
+      "validHrs": 0.11
+    },
+    "ckb": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 1,
+        "other": 412,
+        "test": 1,
+        "train": 40,
+        "validated": 41
+      },
+      "duration": 2171952,
+      "reportedSentences": 0,
+      "validatedSentences": 20504,
+      "unvalidatedSentences": 14730,
+      "clips": 454,
+      "splits": {
+        "accent": {
+          "": 15
+        },
+        "variant": {},
+        "age": {
+          "sixties": 0.7996,
+          "": 0.0903,
+          "twenties": 0.1101
+        },
+        "gender": {
+          "male_masculine": 0.7996,
+          "": 0.2004
+        },
+        "sentence_domain": {
+          "general": 17,
+          "healthcare": 3,
+          "history_law_government": 4,
+          "agriculture_food": 2,
+          "media_entertainment": 5
+        }
+      },
+      "users": 11,
+      "size": 14829487,
+      "checksum": "ab27d57b5ffe39c4e0a5d1505cd4b91d31b371d622150969aa37d14be4f266e8",
+      "avgDurationSecs": 4.784,
+      "validDurationSecs": 196.145,
+      "totalHrs": 0.6,
+      "validHrs": 0.05
+    },
+    "cnh": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 30,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 169164,
+      "reportedSentences": 0,
+      "validatedSentences": 5218,
+      "unvalidatedSentences": 0,
+      "clips": 30,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 1277196,
+      "checksum": "6aad3554b18af1631ce97142784011fa942a576cf497e84636321ee678ade2fd",
+      "avgDurationSecs": 5.639,
+      "validDurationSecs": 0,
+      "totalHrs": 0.04,
+      "validHrs": 0
+    },
+    "cs": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 157,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 700776,
+      "reportedSentences": 8,
+      "validatedSentences": 451363,
+      "unvalidatedSentences": 59,
+      "clips": 157,
+      "splits": {
+        "accent": {
+          "": 15
+        },
+        "variant": {},
+        "age": {
+          "": 0.9682,
+          "thirties": 0.0318
+        },
+        "gender": {
+          "": 0.9682,
+          "male_masculine": 0.0318
+        },
+        "sentence_domain": {
+          "healthcare": 3,
+          "nature_environment": 1,
+          "language_fundamentals": 1
+        }
+      },
+      "users": 10,
+      "size": 34821042,
+      "checksum": "67771abd734f60337c287d0fc2f28258c7b0adc009ae09314ca17675c11a2ceb",
+      "avgDurationSecs": 4.464,
+      "validDurationSecs": 0,
+      "totalHrs": 0.19,
+      "validHrs": 0
+    },
+    "cv": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 1,
+        "other": 4,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 39960,
+      "reportedSentences": 0,
+      "validatedSentences": 4382,
+      "unvalidatedSentences": 5,
+      "clips": 5,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 560054,
+      "checksum": "21523f8b18a9d5fb5712cbe3ee896cf70a4b45f396c118bd97f5b212d23a3181",
+      "avgDurationSecs": 7.992,
+      "validDurationSecs": 0,
+      "totalHrs": 0.01,
+      "validHrs": 0
+    },
+    "cy": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 155,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 1194948,
+      "reportedSentences": 0,
+      "validatedSentences": 118044,
+      "unvalidatedSentences": 15,
+      "clips": 155,
+      "splits": {
+        "accent": {
+          "united_kingdom": 100,
+          "": 100
+        },
+        "variant": {
+          "cy-northeas": 5,
+          "cy-southwes": 100
+        },
+        "age": {
+          "": 0.1613,
+          "thirties": 0.5806,
+          "fifties": 0.2581
+        },
+        "gender": {
+          "": 0.1613,
+          "male_masculine": 0.5806,
+          "female_feminine": 0.2581
+        },
+        "sentence_domain": {}
+      },
+      "users": 7,
+      "size": 14914083,
+      "checksum": "98652358083208b732518397f31942ad76f4016cb025dc50c681938cba4e4012",
+      "avgDurationSecs": 7.709,
+      "validDurationSecs": 0,
+      "totalHrs": 0.33,
+      "validHrs": 0
+    },
+    "dag": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 6,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 28404,
+      "reportedSentences": 0,
+      "validatedSentences": 5603,
+      "unvalidatedSentences": 15135,
+      "clips": 6,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 1421384,
+      "checksum": "0c5cbbef44097af2588dbded035476b3bb7a1fde87550353ddcf9df27766fd68",
+      "avgDurationSecs": 4.734,
+      "validDurationSecs": 0,
+      "totalHrs": 0,
+      "validHrs": 0
+    },
+    "dar": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 145,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 1135584,
+      "reportedSentences": 0,
+      "validatedSentences": 6625,
+      "unvalidatedSentences": 644,
+      "clips": 145,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "teens": 0.4483,
+          "": 0.2069,
+          "twenties": 0.3448
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "general": 145,
+          "media_entertainment": 86,
+          "news_current_affairs": 85,
+          "history_law_government": 19
+        }
+      },
+      "users": 8,
+      "size": 7253216,
+      "checksum": "ffef3c2b02e7bb382128f08cb58137baf4cf65632f237f061f20f6b3ab50209a",
+      "avgDurationSecs": 7.832,
+      "validDurationSecs": 0,
+      "totalHrs": 0.31,
+      "validHrs": 0
+    },
+    "de": {
+      "buckets": {
+        "dev": 459,
+        "invalidated": 179,
+        "other": 349,
+        "test": 438,
+        "train": 674,
+        "validated": 1574
+      },
+      "duration": 12734856,
+      "reportedSentences": 73,
+      "validatedSentences": 2058211,
+      "unvalidatedSentences": 1548,
+      "clips": 2102,
+      "splits": {
+        "accent": {
+          "germany": 1200,
+          "austria": 75,
+          "poland": 5,
+          "": 5
+        },
+        "variant": {},
+        "age": {
+          "fourties": 0.4386,
+          "twenties": 0.0081,
+          "": 0.2683,
+          "sixties": 0.1813,
+          "fifties": 0.0214,
+          "eighties": 0.0071,
+          "thirties": 0.0752
+        },
+        "gender": {
+          "male_masculine": 0.5014,
+          "": 0.4891,
+          "female_feminine": 0.0095
+        },
+        "sentence_domain": {
+          "technology_robotics": 1,
+          "nature_environment": 1,
+          "general": 8,
+          "history_law_government": 1,
+          "agriculture_food": 1
+        }
+      },
+      "users": 55,
+      "size": 219576624,
+      "checksum": "849817b21dec1aaa505ca83fc62804d65fb07f0bd29936204be36db1b84d33c0",
+      "avgDurationSecs": 6.058,
+      "validDurationSecs": 9535.996,
+      "totalHrs": 3.53,
+      "validHrs": 2.64
+    },
+    "dsb": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 1139,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 7585416,
+      "reportedSentences": 0,
+      "validatedSentences": 796,
+      "unvalidatedSentences": 237,
+      "clips": 1139,
+      "splits": {
+        "accent": {
+          "": 345
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "media_entertainment": 634,
+          "history_law_government": 126,
+          "news_current_affairs": 85,
+          "general": 263,
+          "nature_environment": 1
+        }
+      },
+      "users": 3,
+      "size": 44908893,
+      "checksum": "8d0d151351756c96bbcb6be43d348e2a9c92ffda227954155638ccdb9d730d1b",
+      "avgDurationSecs": 6.66,
+      "validDurationSecs": 0,
+      "totalHrs": 2.1,
+      "validHrs": 0
+    },
+    "el": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 75,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 326268,
+      "reportedSentences": 0,
+      "validatedSentences": 9066,
+      "unvalidatedSentences": 2680,
+      "clips": 75,
+      "splits": {
+        "accent": {
+          "": 20
+        },
+        "variant": {},
+        "age": {
+          "": 0.2667,
+          "thirties": 0.7333
+        },
+        "gender": {
+          "": 0.8,
+          "male_masculine": 0.2
+        },
+        "sentence_domain": {}
+      },
+      "users": 5,
+      "size": 2408596,
+      "checksum": "8207b7f2603ec7d1650f23d6feaede8139cadc853abed68791c24474cbdc0f25",
+      "avgDurationSecs": 4.35,
+      "validDurationSecs": 0,
+      "totalHrs": 0.09,
+      "validHrs": 0
+    },
+    "en": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 6931,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 43532604,
+      "reportedSentences": 179,
+      "validatedSentences": 1683024,
+      "unvalidatedSentences": 41144,
+      "clips": 6931,
+      "splits": {
+        "accent": {
+          "us": 870,
+          "hongkong": 5,
+          "scotland": 446,
+          "african": 75,
+          "": 409,
+          "england": 1135,
+          "australia": 120,
+          "philippines": 11,
+          "indian": 461,
+          "canada": 40,
+          "ireland": 5,
+          "newzealand": 20,
+          "bermuda": 10
+        },
+        "variant": {},
+        "age": {
+          "twenties": 0.3626,
+          "": 0.3259,
+          "fourties": 0.0721,
+          "sixties": 0.1402,
+          "teens": 0.0534,
+          "thirties": 0.0307,
+          "fifties": 0.015
+        },
+        "gender": {
+          "": 0.5672,
+          "female_feminine": 0.2073,
+          "male_masculine": 0.2255
+        },
+        "sentence_domain": {
+          "history_law_government": 18,
+          "general": 56,
+          "media_entertainment": 5,
+          "technology_robotics": 10,
+          "healthcare": 1,
+          "nature_environment": 5,
+          "finance": 3,
+          "language_fundamentals": 7,
+          "agriculture_food": 3
+        }
+      },
+      "users": 406,
+      "size": 373374304,
+      "checksum": "7cc25242aa89f1c628e2a263b53b57fe0d27c749e10db749322c8e5a1b31dac0",
+      "avgDurationSecs": 6.281,
+      "validDurationSecs": 0,
+      "totalHrs": 12.09,
+      "validHrs": 0
+    },
+    "eo": {
+      "buckets": {
+        "dev": 7,
+        "invalidated": 1,
+        "other": 4714,
+        "test": 5,
+        "train": 10,
+        "validated": 23
+      },
+      "duration": 31300812,
+      "reportedSentences": 20,
+      "validatedSentences": 181417,
+      "unvalidatedSentences": 21615,
+      "clips": 4738,
+      "splits": {
+        "accent": {
+          "internacia": 2918,
+          "": 45
+        },
+        "variant": {},
+        "age": {
+          "twenties": 0.3388,
+          "eighties": 0.6022,
+          "": 0.0285,
+          "fourties": 0.0179,
+          "thirties": 0.0032,
+          "seventies": 0.0095
+        },
+        "gender": {
+          "female_feminine": 0.3282,
+          "male_masculine": 0.6254,
+          "": 0.0464
+        },
+        "sentence_domain": {}
+      },
+      "users": 21,
+      "size": 196963704,
+      "checksum": "d09d9062a9ca0be62cf4096f2e17f7d20390ca40d4f018c5ffa61ec130027cdc",
+      "avgDurationSecs": 6.606,
+      "validDurationSecs": 151.946,
+      "totalHrs": 8.69,
+      "validHrs": 0.04
+    },
+    "es": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 1662,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 9240444,
+      "reportedSentences": 23,
+      "validatedSentences": 1082875,
+      "unvalidatedSentences": 5235,
+      "clips": 1662,
+      "splits": {
+        "accent": {
+          "mexicano": 10,
+          "nortepeninsular": 234,
+          "andino": 35,
+          "rioplatense": 89,
+          "americacentral": 45,
+          "chileno": 20,
+          "caribe": 15,
+          "surpeninsular": 987,
+          "": 50
+        },
+        "variant": {},
+        "age": {
+          "": 0.1396,
+          "teens": 0.003,
+          "twenties": 0.0752,
+          "sixties": 0.5969,
+          "fifties": 0.012,
+          "thirties": 0.0211,
+          "fourties": 0.1462,
+          "seventies": 0.006
+        },
+        "gender": {
+          "": 0.2954,
+          "female_feminine": 0.003,
+          "male_masculine": 0.7016
+        },
+        "sentence_domain": {
+          "general": 33,
+          "history_law_government": 12,
+          "media_entertainment": 12,
+          "technology_robotics": 2,
+          "news_current_affairs": 1
+        }
+      },
+      "users": 53,
+      "size": 128663842,
+      "checksum": "ba4c4eb13837bd3bd659b52656388eafe213215b23fa3710975b89a5c5168bf7",
+      "avgDurationSecs": 5.56,
+      "validDurationSecs": 0,
+      "totalHrs": 2.56,
+      "validHrs": 0
+    },
+    "eu": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 71,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 375948,
+      "reportedSentences": 0,
+      "validatedSentences": 1018163,
+      "unvalidatedSentences": 12817,
+      "clips": 71,
+      "splits": {
+        "accent": {
+          "mendebalekoa": 55,
+          "": 5,
+          "erdialdekoa_nafarra": 5
+        },
+        "variant": {},
+        "age": {
+          "fourties": 0.2113,
+          "": 0.7887
+        },
+        "gender": {
+          "male_masculine": 0.2113,
+          "": 0.7887
+        },
+        "sentence_domain": {
+          "general": 70
+        }
+      },
+      "users": 7,
+      "size": 70693532,
+      "checksum": "28cb0410449631fa29a34f98430bf190861db0eb908bfc801e5a813f4cde7130",
+      "avgDurationSecs": 5.295,
+      "validDurationSecs": 0,
+      "totalHrs": 0.1,
+      "validHrs": 0
+    },
+    "fa": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 1,
+        "other": 3883,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 11872080,
+      "reportedSentences": 43,
+      "validatedSentences": 60280,
+      "unvalidatedSentences": 295048,
+      "clips": 3884,
+      "splits": {
+        "accent": {
+          "": 7024
+        },
+        "variant": {},
+        "age": {
+          "twenties": 0.8404,
+          "": 0.0108,
+          "fourties": 0.1398,
+          "thirties": 0.009
+        },
+        "gender": {
+          "male_masculine": 0.8378,
+          "": 0.1622
+        },
+        "sentence_domain": {
+          "automotive_transport": 23,
+          "technology_robotics": 33,
+          "nature_environment": 14,
+          "general": 152,
+          "history_law_government": 84,
+          "language_fundamentals": 26,
+          "healthcare": 18,
+          "news_current_affairs": 12,
+          "finance": 6
+        }
+      },
+      "users": 8,
+      "size": 86071751,
+      "checksum": "35d3719de31686b8aa2c7a68a5fbf1ca3834cf5cc4626775eaba4150e035a665",
+      "avgDurationSecs": 3.057,
+      "validDurationSecs": 0,
+      "totalHrs": 3.29,
+      "validHrs": 0
+    },
+    "fr": {
+      "buckets": {
+        "dev": 66,
+        "invalidated": 3,
+        "other": 1265,
+        "test": 70,
+        "train": 78,
+        "validated": 215
+      },
+      "duration": 6887448,
+      "reportedSentences": 25,
+      "validatedSentences": 1664620,
+      "unvalidatedSentences": 152846,
+      "clips": 1483,
+      "splits": {
+        "accent": {
+          "belgium": 70,
+          "": 80,
+          "fr-metro-north": 35,
+          "fr-metro-west": 149,
+          "fr-metro-south": 55,
+          "switzerland": 25,
+          "canada": 25,
+          "fr-metro-east": 15,
+          "cameroon": 30,
+          "benin": 5,
+          "cote_d_ivoire": 10
+        },
+        "variant": {
+          "fr-europe": 219,
+          "fr-metro": 350,
+          "fr-namerica": 20,
+          "fr-safrica": 5
+        },
+        "age": {
+          "": 0.5968,
+          "thirties": 0.0877,
+          "fifties": 0.0135,
+          "seventies": 0.0169,
+          "fourties": 0.2104,
+          "sixties": 0.0236,
+          "teens": 0.0169,
+          "twenties": 0.0344
+        },
+        "gender": {
+          "": 0.7842,
+          "male_masculine": 0.209,
+          "female_feminine": 0.0067
+        },
+        "sentence_domain": {
+          "nature_environment": 455,
+          "general": 343,
+          "history_law_government": 406,
+          "service_retail": 100,
+          "media_entertainment": 62,
+          "agriculture_food": 76,
+          "technology_robotics": 40,
+          "automotive_transport": 1
+        }
+      },
+      "users": 98,
+      "size": 164976908,
+      "checksum": "04868a75a834ba9488a26aa1184add29c4422aff9947d3268592d23e62a7fbb4",
+      "avgDurationSecs": 4.644,
+      "validDurationSecs": 998.517,
+      "totalHrs": 1.91,
+      "validHrs": 0.27
+    },
+    "ga-IE": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 20,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 136116,
+      "reportedSentences": 0,
+      "validatedSentences": 4883,
+      "unvalidatedSentences": 1492,
+      "clips": 20,
+      "splits": {
+        "accent": {},
+        "variant": {
+          "ga-IE-mumhan": 20
+        },
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 1246096,
+      "checksum": "fd7f6cbfed67f6a4f432dec838de8df7f13f2b0a633fcf52e13e71dc5709181f",
+      "avgDurationSecs": 6.806,
+      "validDurationSecs": 0,
+      "totalHrs": 0.03,
+      "validHrs": 0
+    },
+    "gju": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 7,
+        "other": 1222,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 6115608,
+      "reportedSentences": 0,
+      "validatedSentences": 3852,
+      "unvalidatedSentences": 2,
+      "clips": 1229,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "general": 1
+        }
+      },
+      "users": 1,
+      "size": 36095818,
+      "checksum": "7c8159e4e8ebe92a22d4bea7a47a3f7ec2777d6d88268d20a525092f99e71872",
+      "avgDurationSecs": 4.976,
+      "validDurationSecs": 0,
+      "totalHrs": 1.69,
+      "validHrs": 0
+    },
+    "gl": {
+      "buckets": {
+        "dev": 2,
+        "invalidated": 0,
+        "other": 3594,
+        "test": 5,
+        "train": 14,
+        "validated": 21
+      },
+      "duration": 16392240,
+      "reportedSentences": 0,
+      "validatedSentences": 1004044,
+      "unvalidatedSentences": 1822,
+      "clips": 3615,
+      "splits": {
+        "accent": {
+          "normativo": 251,
+          "oriental": 232,
+          "central": 1076,
+          "neofalante": 15
+        },
+        "variant": {},
+        "age": {
+          "fifties": 0.0136,
+          "": 0.4498,
+          "twenties": 0.5187,
+          "thirties": 0.018
+        },
+        "gender": {
+          "female_feminine": 0.8147,
+          "male_masculine": 0.008,
+          "": 0.1773
+        },
+        "sentence_domain": {
+          "media_entertainment": 6,
+          "general": 8
+        }
+      },
+      "users": 21,
+      "size": 163329148,
+      "checksum": "c72bd8462b7e0ed883d3f78672a0158568e3f0831ce8228aef89c887331232ec",
+      "avgDurationSecs": 4.535,
+      "validDurationSecs": 95.225,
+      "totalHrs": 4.55,
+      "validHrs": 0.02
+    },
+    "gsw": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 43,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 337032,
+      "reportedSentences": 0,
+      "validatedSentences": 88,
+      "unvalidatedSentences": 13,
+      "clips": 43,
+      "splits": {
+        "accent": {
+          "": 6
+        },
+        "variant": {
+          "gsw-FR-hochalem": 6,
+          "gsw-FR-sudnalem": 3
+        },
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "general": 33,
+          "healthcare": 2,
+          "media_entertainment": 9,
+          "service_retail": 2,
+          "news_current_affairs": 3,
+          "history_law_government": 1
+        }
+      },
+      "users": 4,
+      "size": 2002657,
+      "checksum": "c0b8947cf48d5de94cea8d45876d0ed996b73d78a697d099115b07aed135e7f2",
+      "avgDurationSecs": 7.838,
+      "validDurationSecs": 0,
+      "totalHrs": 0.09,
+      "validHrs": 0
+    },
+    "gya": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 135,
+        "test": 0,
+        "train": 22,
+        "validated": 22
+      },
+      "duration": 999324,
+      "reportedSentences": 0,
+      "validatedSentences": 1054,
+      "unvalidatedSentences": 1,
+      "clips": 157,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 2,
+      "size": 4519064,
+      "checksum": "cc87f19af89ade21d10809228432949048343ecf78920540964a6672cc641a9f",
+      "avgDurationSecs": 6.365,
+      "validDurationSecs": 140.033,
+      "totalHrs": 0.27,
+      "validHrs": 0.03
+    },
+    "ha": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 778,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 3857256,
+      "reportedSentences": 0,
+      "validatedSentences": 5505,
+      "unvalidatedSentences": 186,
+      "clips": 778,
+      "splits": {
+        "accent": {
+          "": 304
+        },
+        "variant": {
+          "ha-kanawa": 706
+        },
+        "age": {
+          "twenties": 0.5887,
+          "": 0.3728,
+          "thirties": 0.0386
+        },
+        "gender": {
+          "": 0.9807,
+          "female_feminine": 0.0193
+        },
+        "sentence_domain": {}
+      },
+      "users": 18,
+      "size": 22852657,
+      "checksum": "e1e7a5122be146cbee25ef060e82452ad7ffcdb67c0294bf1451e7e43c334de4",
+      "avgDurationSecs": 4.958,
+      "validDurationSecs": 0,
+      "totalHrs": 1.07,
+      "validHrs": 0
+    },
+    "hi": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 57,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 376056,
+      "reportedSentences": 0,
+      "validatedSentences": 32207,
+      "unvalidatedSentences": 9963,
+      "clips": 57,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 0.9123,
+          "thirties": 0.0877
+        },
+        "gender": {
+          "": 0.9123,
+          "female_feminine": 0.0877
+        },
+        "sentence_domain": {}
+      },
+      "users": 6,
+      "size": 5238515,
+      "checksum": "3a74cc43327fd8f6fa50e7905438547a4b1dfdc6f441acdeb5310f5481ba49c7",
+      "avgDurationSecs": 6.597,
+      "validDurationSecs": 0,
+      "totalHrs": 0.1,
+      "validHrs": 0
+    },
+    "hr": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 5,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 22896,
+      "reportedSentences": 0,
+      "validatedSentences": 1781,
+      "unvalidatedSentences": 911,
+      "clips": 5,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "media_entertainment": 1,
+          "nature_environment": 1,
+          "news_current_affairs": 1
+        }
+      },
+      "users": 1,
+      "size": 293137,
+      "checksum": "cc8701b979e2c3b097bd35bc98ac479bedec81179200db73e60ddf853888e860",
+      "avgDurationSecs": 4.579,
+      "validDurationSecs": 0,
+      "totalHrs": 0,
+      "validHrs": 0
+    },
+    "hsb": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 10496,
+        "test": 0,
+        "train": 3,
+        "validated": 3
+      },
+      "duration": 73420812,
+      "reportedSentences": 10,
+      "validatedSentences": 8231,
+      "unvalidatedSentences": 1628,
+      "clips": 10499,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "teens": 0.7712,
+          "fifties": 0.001,
+          "": 0.2278
+        },
+        "gender": {
+          "": 0.9249,
+          "female_feminine": 0.0751
+        },
+        "sentence_domain": {
+          "service_retail": 29,
+          "agriculture_food": 3,
+          "news_current_affairs": 30,
+          "media_entertainment": 1
+        }
+      },
+      "users": 6,
+      "size": 435398559,
+      "checksum": "5bda7fd05b9169216c3fbb93fa55390c5912afc6bccff697f595c9760f465c27",
+      "avgDurationSecs": 6.993,
+      "validDurationSecs": 20.979,
+      "totalHrs": 20.39,
+      "validHrs": 0
+    },
+    "hu": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 74,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 413748,
+      "reportedSentences": 0,
+      "validatedSentences": 326554,
+      "unvalidatedSentences": 216,
+      "clips": 74,
+      "splits": {
+        "accent": {
+          "": 54
+        },
+        "variant": {},
+        "age": {
+          "fourties": 0.1351,
+          "": 0.8649
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "history_law_government": 1,
+          "general": 4
+        }
+      },
+      "users": 6,
+      "size": 24434007,
+      "checksum": "4ce1353bdaf021ecf06e86fd1b8c4eacfc0beb74b5f03f56ae2f966a53575e2d",
+      "avgDurationSecs": 5.591,
+      "validDurationSecs": 0,
+      "totalHrs": 0.11,
+      "validHrs": 0
+    },
+    "hy-AM": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 2,
+        "other": 743,
+        "test": 0,
+        "train": 1,
+        "validated": 1
+      },
+      "duration": 4213944,
+      "reportedSentences": 3,
+      "validatedSentences": 237473,
+      "unvalidatedSentences": 1729,
+      "clips": 746,
+      "splits": {
+        "accent": {
+          "": 5
+        },
+        "variant": {},
+        "age": {
+          "": 0.9893,
+          "twenties": 0.0107
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 124,
+      "size": 42784148,
+      "checksum": "8c3a54c4b0150ea616030c0649989ceacfd1cef199e9bc1d3ea89a8a34ba42c3",
+      "avgDurationSecs": 5.649,
+      "validDurationSecs": 5.649,
+      "totalHrs": 1.17,
+      "validHrs": 0
+    },
+    "id": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 375,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 1541808,
+      "reportedSentences": 0,
+      "validatedSentences": 13505,
+      "unvalidatedSentences": 11683,
+      "clips": 375,
+      "splits": {
+        "accent": {
+          "": 10
+        },
+        "variant": {},
+        "age": {
+          "twenties": 0.0133,
+          "thirties": 0.0133,
+          "": 0.1333,
+          "fourties": 0.84
+        },
+        "gender": {
+          "": 0.16,
+          "female_feminine": 0.84
+        },
+        "sentence_domain": {}
+      },
+      "users": 7,
+      "size": 9821551,
+      "checksum": "a2e622a16090c9c01ca2501ebaebcf6445ae4af99f3d7c34abe6432892db6a37",
+      "avgDurationSecs": 4.111,
+      "validDurationSecs": 0,
+      "totalHrs": 0.42,
+      "validHrs": 0
+    },
+    "ig": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 202,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 1152000,
+      "reportedSentences": 4,
+      "validatedSentences": 15468,
+      "unvalidatedSentences": 2926,
+      "clips": 202,
+      "splits": {
+        "accent": {},
+        "variant": {
+          "ig-cntrl": 53,
+          "ig-stand": 19,
+          "ig-abaka": 5
+        },
+        "age": {
+          "thirties": 0.2871,
+          "": 0.0743,
+          "teens": 0.3465,
+          "twenties": 0.2921
+        },
+        "gender": {
+          "": 0.3366,
+          "female_feminine": 0.6634
+        },
+        "sentence_domain": {
+          "technology_robotics": 1
+        }
+      },
+      "users": 8,
+      "size": 7661581,
+      "checksum": "e0acc33eeb5a5f44fdaeba880ff5c5a4fb125f3d8fb4c6349124f5004d6f62dd",
+      "avgDurationSecs": 5.703,
+      "validDurationSecs": 0,
+      "totalHrs": 0.32,
+      "validHrs": 0
+    },
+    "it": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 2115,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 13293036,
+      "reportedSentences": 2,
+      "validatedSentences": 925262,
+      "unvalidatedSentences": 788,
+      "clips": 2115,
+      "splits": {
+        "accent": {
+          "": 50
+        },
+        "variant": {},
+        "age": {
+          "": 0.0265,
+          "sixties": 0.9636,
+          "twenties": 0.0005,
+          "thirties": 0.0095
+        },
+        "gender": {
+          "": 0.0364,
+          "male_masculine": 0.9636
+        },
+        "sentence_domain": {
+          "history_law_government": 1,
+          "news_current_affairs": 1
+        }
+      },
+      "users": 12,
+      "size": 142054573,
+      "checksum": "ee434e514a533913ee5d6a635622841b0d71fd8b0834c403bbc2979c1992d7a3",
+      "avgDurationSecs": 6.285,
+      "validDurationSecs": 0,
+      "totalHrs": 3.69,
+      "validHrs": 0
+    },
+    "ja": {
+      "buckets": {
+        "dev": 72,
+        "invalidated": 161,
+        "other": 13965,
+        "test": 74,
+        "train": 79,
+        "validated": 552
+      },
+      "duration": 67119408,
+      "reportedSentences": 5,
+      "validatedSentences": 45360,
+      "unvalidatedSentences": 6213,
+      "clips": 14678,
+      "splits": {
+        "accent": {
+          "": 802
+        },
+        "variant": {},
+        "age": {
+          "fourties": 0.1352,
+          "": 0.1067,
+          "thirties": 0.1353,
+          "fifties": 0.2582,
+          "twenties": 0.272,
+          "sixties": 0.0619,
+          "seventies": 0.0171,
+          "teens": 0.0136
+        },
+        "gender": {
+          "": 0.4567,
+          "male_masculine": 0.0113,
+          "female_feminine": 0.5041,
+          "do_not_wish_to_say": 0.0279
+        },
+        "sentence_domain": {
+          "general": 2053,
+          "agriculture_food": 412,
+          "finance": 101,
+          "automotive_transport": 69,
+          "media_entertainment": 177,
+          "language_fundamentals": 230,
+          "healthcare": 169,
+          "nature_environment": 71,
+          "technology_robotics": 51,
+          "history_law_government": 61,
+          "service_retail": 59,
+          "news_current_affairs": 71
+        }
+      },
+      "users": 165,
+      "size": 397272376,
+      "checksum": "240280ec4911a1c2c3f62746a479eddf0a599f3169ef192d7371b06f96144ab5",
+      "avgDurationSecs": 4.573,
+      "validDurationSecs": 2524.18,
+      "totalHrs": 18.64,
+      "validHrs": 0.7
+    },
+    "ka": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 15,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 101772,
+      "reportedSentences": 0,
+      "validatedSentences": 137700,
+      "unvalidatedSentences": 3003,
+      "clips": 15,
+      "splits": {
+        "accent": {
+          "": 5
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "general": 1
+        }
+      },
+      "users": 3,
+      "size": 12033794,
+      "checksum": "fa323f217971850a55b4f92f2362f064be743a16401f272581da3bef9927f4db",
+      "avgDurationSecs": 6.785,
+      "validDurationSecs": 0,
+      "totalHrs": 0.02,
+      "validHrs": 0
+    },
+    "kab": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 30,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 169776,
+      "reportedSentences": 0,
+      "validatedSentences": 183036,
+      "unvalidatedSentences": 206243,
+      "clips": 30,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 2,
+      "size": 24084193,
+      "checksum": "2e6e274175492cfcb8ba465d70167c0f6c33fa2427cf58f83cc6eb7ccdb2841e",
+      "avgDurationSecs": 5.659,
+      "validDurationSecs": 0,
+      "totalHrs": 0.04,
+      "validHrs": 0
+    },
+    "kbd": {
+      "buckets": {
+        "dev": 3,
+        "invalidated": 0,
+        "other": 3049,
+        "test": 3,
+        "train": 4,
+        "validated": 10
+      },
+      "duration": 21296304,
+      "reportedSentences": 54,
+      "validatedSentences": 33001,
+      "unvalidatedSentences": 2402,
+      "clips": 3059,
+      "splits": {
+        "accent": {
+          "terek": 233,
+          "bakhsan": 195,
+          "malka": 348
+        },
+        "variant": {
+          "kbd-RU": 35,
+          "kbd-Cyrl": 2603
+        },
+        "age": {
+          "thirties": 0.0739,
+          "twenties": 0.5123,
+          "fifties": 0.1893,
+          "": 0.0785,
+          "fourties": 0.1461
+        },
+        "gender": {
+          "": 0.2524,
+          "female_feminine": 0.7476
+        },
+        "sentence_domain": {
+          "general": 3058
+        }
+      },
+      "users": 24,
+      "size": 125807348,
+      "checksum": "e7e70e54e1f1d1c3b3ddb0c69cba27d9cab6c76bcbe6bd7996ea0f0677067564",
+      "avgDurationSecs": 6.962,
+      "validDurationSecs": 69.619,
+      "totalHrs": 5.91,
+      "validHrs": 0.01
+    },
+    "kjh": {
+      "buckets": {
+        "dev": 772,
+        "invalidated": 30,
+        "other": 3609,
+        "test": 700,
+        "train": 1200,
+        "validated": 2990
+      },
+      "duration": 30581388,
+      "reportedSentences": 0,
+      "validatedSentences": 3572,
+      "unvalidatedSentences": 35,
+      "clips": 6629,
+      "splits": {
+        "accent": {
+          "": 15
+        },
+        "variant": {},
+        "age": {
+          "": 0.5812,
+          "fourties": 0.0068,
+          "fifties": 0.0169,
+          "twenties": 0.017,
+          "teens": 0.2263,
+          "thirties": 0.1518
+        },
+        "gender": {
+          "": 0.75,
+          "female_feminine": 0.25
+        },
+        "sentence_domain": {
+          "general": 6629
+        }
+      },
+      "users": 41,
+      "size": 176982391,
+      "checksum": "a1c9918a4a1547c0e6f7339df6dc01b86b5eec917f9757f8595dc35fb3582f39",
+      "avgDurationSecs": 4.613,
+      "validDurationSecs": 13793.687,
+      "totalHrs": 8.49,
+      "validHrs": 3.83
+    },
+    "kk": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 364,
+        "test": 0,
+        "train": 1,
+        "validated": 1
+      },
+      "duration": 1674792,
+      "reportedSentences": 1,
+      "validatedSentences": 6286,
+      "unvalidatedSentences": 184,
+      "clips": 365,
+      "splits": {
+        "accent": {
+          "": 85
+        },
+        "variant": {},
+        "age": {
+          "teens": 0.6027,
+          "twenties": 0.274,
+          "": 0.0274,
+          "thirties": 0.0959
+        },
+        "gender": {
+          "": 0.7123,
+          "female_feminine": 0.2877
+        },
+        "sentence_domain": {}
+      },
+      "users": 5,
+      "size": 10228858,
+      "checksum": "6d8910089da5a4a34ed3dbd0b47233a0cf86fbab843ea09652b0818ee555fc38",
+      "avgDurationSecs": 4.588,
+      "validDurationSecs": 4.588,
+      "totalHrs": 0.46,
+      "validHrs": 0
+    },
+    "km": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 5,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 33840,
+      "reportedSentences": 0,
+      "validatedSentences": 364,
+      "unvalidatedSentences": 4607,
+      "clips": 5,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "general": 2,
+          "agriculture_food": 1
+        }
+      },
+      "users": 1,
+      "size": 698675,
+      "checksum": "db21cd447cce8ec03b6715bcbc9a63483e1b9968fc06cbb62e890e49b7bd565f",
+      "avgDurationSecs": 6.768,
+      "validDurationSecs": 0,
+      "totalHrs": 0,
+      "validHrs": 0
+    },
+    "kmr": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 6272,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 27933156,
+      "reportedSentences": 38,
+      "validatedSentences": 17034,
+      "unvalidatedSentences": 1134,
+      "clips": 6272,
+      "splits": {
+        "accent": {
+          "": 6193
+        },
+        "variant": {},
+        "age": {
+          "fourties": 0.8179,
+          "teens": 0.1342,
+          "": 0.0446,
+          "twenties": 0.0024,
+          "thirties": 0.0008
+        },
+        "gender": {
+          "": 0.9786,
+          "female_feminine": 0.0214
+        },
+        "sentence_domain": {
+          "general": 3,
+          "nature_environment": 3,
+          "media_entertainment": 1,
+          "history_law_government": 2,
+          "agriculture_food": 2,
+          "healthcare": 2
+        }
+      },
+      "users": 12,
+      "size": 145162454,
+      "checksum": "ba2bcc4ab92dc45bb393987d4d7ba56e47b641da6893f1cdd0cf15dc3f0e85ac",
+      "avgDurationSecs": 4.454,
+      "validDurationSecs": 0,
+      "totalHrs": 7.75,
+      "validHrs": 0
+    },
+    "ko": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 60,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 343908,
+      "reportedSentences": 0,
+      "validatedSentences": 7465,
+      "unvalidatedSentences": 2573,
+      "clips": 60,
+      "splits": {
+        "accent": {
+          "": 5
+        },
+        "variant": {},
+        "age": {
+          "": 0.5,
+          "twenties": 0.1667,
+          "thirties": 0.3333
+        },
+        "gender": {
+          "": 0.6667,
+          "male_masculine": 0.3333
+        },
+        "sentence_domain": {}
+      },
+      "users": 6,
+      "size": 2513121,
+      "checksum": "36c97a9d4a0089f4fdb752144a6f37718b5c197d716ddb2a406d81ef5d66d55b",
+      "avgDurationSecs": 5.732,
+      "validDurationSecs": 0,
+      "totalHrs": 0.09,
+      "validHrs": 0
+    },
+    "ky": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 10,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 63324,
+      "reportedSentences": 0,
+      "validatedSentences": 5051,
+      "unvalidatedSentences": 237,
+      "clips": 10,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "media_entertainment": 1
+        }
+      },
+      "users": 1,
+      "size": 685108,
+      "checksum": "a63145eb759ce31b086e8efec2031f48dd211451800511de5b427da4d551115f",
+      "avgDurationSecs": 6.332,
+      "validDurationSecs": 0,
+      "totalHrs": 0.01,
+      "validHrs": 0
+    },
+    "lg": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 25,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 135504,
+      "reportedSentences": 0,
+      "validatedSentences": 191412,
+      "unvalidatedSentences": 176,
+      "clips": 25,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 13141027,
+      "checksum": "9c0849e33c63a73d15ffb4f8a742cb56aa971261c05d9682ab952497a8ad41d2",
+      "avgDurationSecs": 5.42,
+      "validDurationSecs": 0,
+      "totalHrs": 0.03,
+      "validHrs": 0
+    },
+    "lt": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 10,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 76968,
+      "reportedSentences": 0,
+      "validatedSentences": 129359,
+      "unvalidatedSentences": 5518,
+      "clips": 10,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 9282245,
+      "checksum": "0f9ee9f0aba4d724ed32dd022a23a528501cde20d84065fb3733bb3bda7c624b",
+      "avgDurationSecs": 7.697,
+      "validDurationSecs": 0,
+      "totalHrs": 0.02,
+      "validHrs": 0
+    },
+    "ltg": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 110,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 637128,
+      "reportedSentences": 0,
+      "validatedSentences": 15115,
+      "unvalidatedSentences": 2275,
+      "clips": 110,
+      "splits": {
+        "accent": {
+          "": 153
+        },
+        "variant": {},
+        "age": {
+          "": 0.3273,
+          "teens": 0.6727
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "general": 109,
+          "history_law_government": 25
+        }
+      },
+      "users": 7,
+      "size": 4491238,
+      "checksum": "6108f645935cce4c1680b8e2023ea2cf82d61695aae12189ad3e2179ed424186",
+      "avgDurationSecs": 5.792,
+      "validDurationSecs": 0,
+      "totalHrs": 0.17,
+      "validHrs": 0
+    },
+    "lv": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 760,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 5019336,
+      "reportedSentences": 15,
+      "validatedSentences": 34710,
+      "unvalidatedSentences": 64916,
+      "clips": 760,
+      "splits": {
+        "accent": {
+          "": 15
+        },
+        "variant": {},
+        "age": {
+          "": 0.5355,
+          "fourties": 0.2105,
+          "thirties": 0.2539
+        },
+        "gender": {
+          "": 0.5355,
+          "female_feminine": 0.1118,
+          "male_masculine": 0.1053,
+          "do_not_wish_to_say": 0.2474
+        },
+        "sentence_domain": {
+          "general": 37,
+          "finance": 3,
+          "service_retail": 2,
+          "nature_environment": 2,
+          "healthcare": 1
+        }
+      },
+      "users": 62,
+      "size": 36483700,
+      "checksum": "174234e33e74cde99a6134cd6233b9c2e6a704b93683b1dc6c7464db02dc81fe",
+      "avgDurationSecs": 6.604,
+      "validDurationSecs": 0,
+      "totalHrs": 1.39,
+      "validHrs": 0
+    },
+    "lzz": {
+      "buckets": {
+        "dev": 1454,
+        "invalidated": 368,
+        "other": 706,
+        "test": 1389,
+        "train": 2087,
+        "validated": 4955
+      },
+      "duration": 30283128,
+      "reportedSentences": 15,
+      "validatedSentences": 104050,
+      "unvalidatedSentences": 1886,
+      "clips": 6029,
+      "splits": {
+        "accent": {
+          "arkaburi": 1992,
+          "": 1135,
+          "artaşenuri": 1261,
+          "xopuri": 327,
+          "vitzuri": 171,
+          "atinuri": 107
+        },
+        "variant": {
+          "lzz-arkaburi": 2636,
+          "lzz-xopuri": 1893,
+          "lzz-atinuri": 1238
+        },
+        "age": {
+          "": 0.0902,
+          "sixties": 0.2347,
+          "fourties": 0.2123,
+          "fifties": 0.1893,
+          "twenties": 0.0849,
+          "seventies": 0.0406,
+          "thirties": 0.148
+        },
+        "gender": {
+          "": 0.3777,
+          "female_feminine": 0.6223
+        },
+        "sentence_domain": {
+          "general": 5842,
+          "nature_environment": 1,
+          "language_fundamentals": 110,
+          "agriculture_food": 24,
+          "healthcare": 1
+        }
+      },
+      "users": 56,
+      "size": 176868262,
+      "checksum": "134c6e8255115a01e041e7c49380e0a77d698d610a08134ba3fe2201a08aa9ff",
+      "avgDurationSecs": 5.023,
+      "validDurationSecs": 24888.522,
+      "totalHrs": 8.41,
+      "validHrs": 6.91
+    },
+    "mk": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 5,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 29196,
+      "reportedSentences": 0,
+      "validatedSentences": 6131,
+      "unvalidatedSentences": 563,
+      "clips": 5,
+      "splits": {
+        "accent": {
+          "": 15
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 664825,
+      "checksum": "2ef100d7c35769e5ba26c0584cb24e6b9f2b057e194a32d876c6804c5939ad1d",
+      "avgDurationSecs": 5.839,
+      "validDurationSecs": 0,
+      "totalHrs": 0,
+      "validHrs": 0
+    },
+    "ml": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 308,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 992232,
+      "reportedSentences": 0,
+      "validatedSentences": 5510,
+      "unvalidatedSentences": 8033,
+      "clips": 308,
+      "splits": {
+        "accent": {
+          "": 561
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 4,
+      "size": 6788778,
+      "checksum": "1b3bfe424ae0bfb39bd79ac31b4e4eacadf3e5cbd565fe221d30a484878daab0",
+      "avgDurationSecs": 3.222,
+      "validDurationSecs": 0,
+      "totalHrs": 0.27,
+      "validHrs": 0
+    },
+    "mn": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 2,
+        "other": 19,
+        "test": 1,
+        "train": 5,
+        "validated": 7
+      },
+      "duration": 135036,
+      "reportedSentences": 0,
+      "validatedSentences": 6099,
+      "unvalidatedSentences": 26,
+      "clips": 28,
+      "splits": {
+        "accent": {
+          "": 7
+        },
+        "variant": {},
+        "age": {
+          "": 0.75,
+          "fourties": 0.25
+        },
+        "gender": {
+          "": 0.9286,
+          "female_feminine": 0.0714
+        },
+        "sentence_domain": {
+          "healthcare": 5,
+          "media_entertainment": 5,
+          "history_law_government": 3,
+          "general": 4,
+          "nature_environment": 7,
+          "language_fundamentals": 4
+        }
+      },
+      "users": 6,
+      "size": 1274794,
+      "checksum": "e42ec36703fd427b97eace34e78840b25737c9f8edd69d5b8ca90a54bfb00e30",
+      "avgDurationSecs": 4.823,
+      "validDurationSecs": 33.759,
+      "totalHrs": 0.03,
+      "validHrs": 0
+    },
+    "mr": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 6,
+        "other": 71,
+        "test": 0,
+        "train": 1,
+        "validated": 1
+      },
+      "duration": 583128,
+      "reportedSentences": 0,
+      "validatedSentences": 6721,
+      "unvalidatedSentences": 12099,
+      "clips": 78,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 3,
+      "size": 4911198,
+      "checksum": "4c77bc143336c4fc8d3ba5bfcf508264a9f694f8bcad2fe4e286a8ae00643d03",
+      "avgDurationSecs": 7.476,
+      "validDurationSecs": 7.476,
+      "totalHrs": 0.16,
+      "validHrs": 0
+    },
+    "ms": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 255,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 1655424,
+      "reportedSentences": 0,
+      "validatedSentences": 308,
+      "unvalidatedSentences": 27,
+      "clips": 255,
+      "splits": {
+        "accent": {
+          "": 15
+        },
+        "variant": {
+          "ms-standard": 142,
+          "ms-dialect": 5
+        },
+        "age": {
+          "": 0.7059,
+          "fifties": 0.2549,
+          "twenties": 0.0392
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "history_law_government": 2,
+          "automotive_transport": 3,
+          "general": 7
+        }
+      },
+      "users": 30,
+      "size": 9696820,
+      "checksum": "6778f84c160e1408c73c59e16f804b9f55c844c6c7b801b7e3a50c3daa655b85",
+      "avgDurationSecs": 6.492,
+      "validDurationSecs": 0,
+      "totalHrs": 0.45,
+      "validHrs": 0
+    },
+    "nan-tw": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 240,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 841536,
+      "reportedSentences": 0,
+      "validatedSentences": 26908,
+      "unvalidatedSentences": 372,
+      "clips": 240,
+      "splits": {
+        "accent": {
+          "": 720
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "general": 240
+        }
+      },
+      "users": 1,
+      "size": 6572028,
+      "checksum": "1fe41c36c0fa1b94f8c05e3fdc28a684b54e02a406d6fde33b9a7550ec3c33e5",
+      "avgDurationSecs": 3.506,
+      "validDurationSecs": 0,
+      "totalHrs": 0.23,
+      "validHrs": 0
+    },
+    "nb-NO": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 10,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 33660,
+      "reportedSentences": 0,
+      "validatedSentences": 4419,
+      "unvalidatedSentences": 3649,
+      "clips": 10,
+      "splits": {
+        "accent": {
+          "": 10
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 2,
+      "size": 710983,
+      "checksum": "01d65731d5e05a6966aa5acb8f2e5b2d457c2fef11dda771340fe49483a38653",
+      "avgDurationSecs": 3.366,
+      "validDurationSecs": 0,
+      "totalHrs": 0,
+      "validHrs": 0
+    },
+    "ne-NP": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 1,
+        "other": 128,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 605268,
+      "reportedSentences": 2,
+      "validatedSentences": 1328,
+      "unvalidatedSentences": 18,
+      "clips": 129,
+      "splits": {
+        "accent": {
+          "": 129
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "general": 1
+        }
+      },
+      "users": 2,
+      "size": 3653631,
+      "checksum": "b9e229339f715e6d834bdd6eece99c3a113fef515bf457487858dce84871bb41",
+      "avgDurationSecs": 4.692,
+      "validDurationSecs": 0,
+      "totalHrs": 0.16,
+      "validHrs": 0
+    },
+    "nl": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 327,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 2067876,
+      "reportedSentences": 3,
+      "validatedSentences": 261142,
+      "unvalidatedSentences": 10300,
+      "clips": 327,
+      "splits": {
+        "accent": {
+          "belgium": 10,
+          "netherlands": 202,
+          "": 10
+        },
+        "variant": {},
+        "age": {
+          "fourties": 0.3058,
+          "": 0.0917,
+          "fifties": 0.6024
+        },
+        "gender": {
+          "": 0.4281,
+          "female_feminine": 0.5719
+        },
+        "sentence_domain": {
+          "general": 124,
+          "automotive_transport": 1,
+          "technology_robotics": 2,
+          "agriculture_food": 1,
+          "history_law_government": 6,
+          "media_entertainment": 1,
+          "language_fundamentals": 2,
+          "finance": 1
+        }
+      },
+      "users": 7,
+      "size": 28683920,
+      "checksum": "bd39bbe075da621032f0fc0bb26bea12db4860d54ed10a2ff0838bcb2b929480",
+      "avgDurationSecs": 6.324,
+      "validDurationSecs": 0,
+      "totalHrs": 0.57,
+      "validHrs": 0
+    },
+    "nn-NO": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 20,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 74412,
+      "reportedSentences": 0,
+      "validatedSentences": 5318,
+      "unvalidatedSentences": 45,
+      "clips": 20,
+      "splits": {
+        "accent": {
+          "": 20
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 758387,
+      "checksum": "ebf4837743294cc4153e8dda2f97cf1daab334c1a1c335f51c0ed5a887b33567",
+      "avgDurationSecs": 3.721,
+      "validDurationSecs": 0,
+      "totalHrs": 0.02,
+      "validHrs": 0
+    },
+    "om": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 25,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 157320,
+      "reportedSentences": 0,
+      "validatedSentences": 18521,
+      "unvalidatedSentences": 480,
+      "clips": 25,
+      "splits": {
+        "accent": {
+          "": 10
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "language_fundamentals": 11,
+          "general": 10,
+          "healthcare": 3,
+          "history_law_government": 1,
+          "news_current_affairs": 1,
+          "agriculture_food": 1
+        }
+      },
+      "users": 3,
+      "size": 1938678,
+      "checksum": "ab867264beda275fa86c9a3d977496d90edc01689bde36bc03762441250f1920",
+      "avgDurationSecs": 6.293,
+      "validDurationSecs": 0,
+      "totalHrs": 0.04,
+      "validHrs": 0
+    },
+    "oru": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 21,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 177984,
+      "reportedSentences": 0,
+      "validatedSentences": 7355,
+      "unvalidatedSentences": 1238,
+      "clips": 21,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 4,
+      "size": 1651296,
+      "checksum": "025eb3ddeaac59b617d7d7d6cd43daea977d352bce1d5632ff3d177393cdccbf",
+      "avgDurationSecs": 8.475,
+      "validDurationSecs": 0,
+      "totalHrs": 0.04,
+      "validHrs": 0
+    },
+    "pa-IN": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 5,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 32184,
+      "reportedSentences": 0,
+      "validatedSentences": 14825,
+      "unvalidatedSentences": 23,
+      "clips": 5,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 1144436,
+      "checksum": "1eae0cbd0b9b48e67c9902ba8e828a070c7d20fbc967616786bfbe4018426762",
+      "avgDurationSecs": 6.437,
+      "validDurationSecs": 0,
+      "totalHrs": 0,
+      "validHrs": 0
+    },
+    "pl": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 279,
+        "test": 0,
+        "train": 2,
+        "validated": 2
+      },
+      "duration": 1705068,
+      "reportedSentences": 0,
+      "validatedSentences": 230337,
+      "unvalidatedSentences": 23543,
+      "clips": 281,
+      "splits": {
+        "accent": {
+          "": 75
+        },
+        "variant": {},
+        "age": {
+          "fifties": 0.1957,
+          "thirties": 0.0712,
+          "": 0.0178,
+          "teens": 0.6085,
+          "fourties": 0.1068
+        },
+        "gender": {
+          "": 0.8932,
+          "male_masculine": 0.1068
+        },
+        "sentence_domain": {
+          "agriculture_food": 5,
+          "general": 9,
+          "technology_robotics": 2,
+          "healthcare": 1,
+          "media_entertainment": 2
+        }
+      },
+      "users": 5,
+      "size": 27948240,
+      "checksum": "c5b6f5f586336ce69b470aae28bf3bd1e4ab8e85fd4f1255f3e22271abd06b7b",
+      "avgDurationSecs": 6.068,
+      "validDurationSecs": 12.136,
+      "totalHrs": 0.47,
+      "validHrs": 0
+    },
+    "ps": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 89,
+        "other": 25527,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 111815136,
+      "reportedSentences": 78,
+      "validatedSentences": 1328248,
+      "unvalidatedSentences": 657036,
+      "clips": 25616,
+      "splits": {
+        "accent": {
+          "": 7479
+        },
+        "variant": {},
+        "age": {
+          "twenties": 0.4934,
+          "thirties": 0.3873,
+          "": 0.0538,
+          "fourties": 0.0023,
+          "sixties": 0.0066,
+          "fifties": 0.0114,
+          "teens": 0.0452
+        },
+        "gender": {
+          "": 0.62,
+          "male_masculine": 0.0033,
+          "female_feminine": 0.3766
+        },
+        "sentence_domain": {
+          "general": 23596,
+          "media_entertainment": 23655,
+          "nature_environment": 23550,
+          "healthcare": 52,
+          "news_current_affairs": 324,
+          "history_law_government": 363,
+          "service_retail": 31,
+          "automotive_transport": 3,
+          "language_fundamentals": 1521,
+          "finance": 10,
+          "agriculture_food": 3,
+          "technology_robotics": 1
+        }
+      },
+      "users": 75,
+      "size": 779504983,
+      "checksum": "5cf9058af04ec4b50afbbad8ab91bb1e1e74df2be2aff6a9f550889069d21ccd",
+      "avgDurationSecs": 4.365,
+      "validDurationSecs": 0,
+      "totalHrs": 31.05,
+      "validHrs": 0
+    },
+    "pt": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 3342,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 13138128,
+      "reportedSentences": 73,
+      "validatedSentences": 43811,
+      "unvalidatedSentences": 126,
+      "clips": 3342,
+      "splits": {
+        "accent": {
+          "": 1106
+        },
+        "variant": {
+          "pt-BR": 3223
+        },
+        "age": {
+          "thirties": 0.1855,
+          "": 0.0461,
+          "twenties": 0.0856,
+          "fourties": 0.6777,
+          "fifties": 0.0036,
+          "sixties": 0.0015
+        },
+        "gender": {
+          "male_masculine": 0.787,
+          "": 0.2071,
+          "non-binary": 0.003,
+          "female_feminine": 0.003
+        },
+        "sentence_domain": {
+          "media_entertainment": 17,
+          "technology_robotics": 86,
+          "agriculture_food": 63,
+          "language_fundamentals": 226,
+          "general": 193,
+          "service_retail": 7,
+          "news_current_affairs": 29,
+          "healthcare": 34,
+          "nature_environment": 18,
+          "history_law_government": 75,
+          "finance": 1,
+          "automotive_transport": 1
+        }
+      },
+      "users": 41,
+      "size": 79507433,
+      "checksum": "d1ff4e7a4e79f6b6bda25bf63485d84cf82d21cac023ab133f4de23c5024a79b",
+      "avgDurationSecs": 3.931,
+      "validDurationSecs": 0,
+      "totalHrs": 3.64,
+      "validHrs": 0
+    },
+    "ro": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 416,
+        "test": 0,
+        "train": 3,
+        "validated": 3
+      },
+      "duration": 1677456,
+      "reportedSentences": 26,
+      "validatedSentences": 13767,
+      "unvalidatedSentences": 94596,
+      "clips": 419,
+      "splits": {
+        "accent": {
+          "ro-crisana": 40
+        },
+        "variant": {
+          "ro-RO": 419
+        },
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 2,
+      "size": 16148653,
+      "checksum": "4b1017b48c92ffe325953fd0a32fa2daac19bd5dbdc2a733062667e271a3977f",
+      "avgDurationSecs": 4.003,
+      "validDurationSecs": 12.01,
+      "totalHrs": 0.46,
+      "validHrs": 0
+    },
+    "ru": {
+      "buckets": {
+        "dev": 18,
+        "invalidated": 32,
+        "other": 949,
+        "test": 43,
+        "train": 87,
+        "validated": 208
+      },
+      "duration": 6758208,
+      "reportedSentences": 8,
+      "validatedSentences": 48076,
+      "unvalidatedSentences": 271,
+      "clips": 1189,
+      "splits": {
+        "accent": {
+          "": 145
+        },
+        "variant": {},
+        "age": {
+          "thirties": 0.4886,
+          "": 0.2119,
+          "twenties": 0.2574,
+          "sixties": 0.0084,
+          "fourties": 0.0336
+        },
+        "gender": {
+          "male_masculine": 0.6392,
+          "": 0.3045,
+          "female_feminine": 0.0563
+        },
+        "sentence_domain": {
+          "general": 16,
+          "history_law_government": 147,
+          "media_entertainment": 4,
+          "nature_environment": 53,
+          "healthcare": 3,
+          "service_retail": 3,
+          "news_current_affairs": 7,
+          "technology_robotics": 2,
+          "language_fundamentals": 2
+        }
+      },
+      "users": 39,
+      "size": 42680651,
+      "checksum": "9cce30af7dcf68affe3dfc85ae59f6cdadda4e6e9df194d708d6b4df287c2356",
+      "avgDurationSecs": 5.684,
+      "validDurationSecs": 1182.26,
+      "totalHrs": 1.87,
+      "validHrs": 0.32
+    },
+    "rw": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 34,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 214740,
+      "reportedSentences": 0,
+      "validatedSentences": 1404879,
+      "unvalidatedSentences": 17,
+      "clips": 34,
+      "splits": {
+        "accent": {
+          "": 15
+        },
+        "variant": {},
+        "age": {
+          "thirties": 0.1471,
+          "": 0.8529
+        },
+        "gender": {
+          "transgender": 0.1471,
+          "": 0.8529
+        },
+        "sentence_domain": {
+          "general": 2,
+          "language_fundamentals": 1
+        }
+      },
+      "users": 5,
+      "size": 89451560,
+      "checksum": "44422782ba5b2d532788cf5f8a0bdcacf56a5d6776184769b677d33cbe9fbb5c",
+      "avgDurationSecs": 6.316,
+      "validDurationSecs": 0,
+      "totalHrs": 0.05,
+      "validHrs": 0
+    },
+    "sc": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 5,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 35964,
+      "reportedSentences": 0,
+      "validatedSentences": 5489,
+      "unvalidatedSentences": 351,
+      "clips": 5,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 542971,
+      "checksum": "9a4aea190f228943961e51592df6614491d7bad4ee57733b010fb8aa35291fa0",
+      "avgDurationSecs": 7.193,
+      "validDurationSecs": 0,
+      "totalHrs": 0,
+      "validHrs": 0
+    },
+    "sd": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 55,
+        "other": 8929,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 34703064,
+      "reportedSentences": 0,
+      "validatedSentences": 13348,
+      "unvalidatedSentences": 71,
+      "clips": 8984,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 0.008,
+          "fourties": 0.4647,
+          "thirties": 0.5273
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "general": 25,
+          "language_fundamentals": 1
+        }
+      },
+      "users": 5,
+      "size": 177717078,
+      "checksum": "c1bd0b0de4470556ece436c800449bc627b1617ff34e6422519a7c85a6f3d743",
+      "avgDurationSecs": 3.863,
+      "validDurationSecs": 0,
+      "totalHrs": 9.63,
+      "validHrs": 0
+    },
+    "sk": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 64,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 246528,
+      "reportedSentences": 0,
+      "validatedSentences": 22259,
+      "unvalidatedSentences": 727,
+      "clips": 64,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "general": 62,
+          "media_entertainment": 3,
+          "technology_robotics": 3,
+          "history_law_government": 37,
+          "news_current_affairs": 3,
+          "nature_environment": 2
+        }
+      },
+      "users": 1,
+      "size": 2907034,
+      "checksum": "2b391cd1ecac74dd3835bc0ea9309dd2c12f19557b31504731ab4f2be82f459e",
+      "avgDurationSecs": 3.852,
+      "validDurationSecs": 0,
+      "totalHrs": 0.06,
+      "validHrs": 0
+    },
+    "sl": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 10,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 44172,
+      "reportedSentences": 0,
+      "validatedSentences": 4209,
+      "unvalidatedSentences": 29,
+      "clips": 10,
+      "splits": {
+        "accent": {
+          "": 5
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 2,
+      "size": 505074,
+      "checksum": "997dc27b27ad3ca0e94ea1c79fa5dcc2788ef499df4012bb3bc06396027fac1f",
+      "avgDurationSecs": 4.417,
+      "validDurationSecs": 0,
+      "totalHrs": 0.01,
+      "validHrs": 0
+    },
+    "sq": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 5,
+        "other": 0,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 43956,
+      "reportedSentences": 0,
+      "validatedSentences": 50009,
+      "unvalidatedSentences": 2635,
+      "clips": 5,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "history_law_government": 5
+        }
+      },
+      "users": 1,
+      "size": 3814088,
+      "checksum": "0ee6bd9e7d496fb0c3ed5473fd50fb34b97a4f391d3434772be0bd283621483c",
+      "avgDurationSecs": 8.791,
+      "validDurationSecs": 0,
+      "totalHrs": 0.01,
+      "validHrs": 0
+    },
+    "sr": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 5,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 33012,
+      "reportedSentences": 0,
+      "validatedSentences": 8210,
+      "unvalidatedSentences": 518,
+      "clips": 5,
+      "splits": {
+        "accent": {
+          "": 5
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "general": 1,
+          "language_fundamentals": 1
+        }
+      },
+      "users": 1,
+      "size": 698877,
+      "checksum": "2002e9220221e8958527f27bc466d54e65064d8356a75d72fc7ef0f3f988c3a4",
+      "avgDurationSecs": 6.602,
+      "validDurationSecs": 0,
+      "totalHrs": 0,
+      "validHrs": 0
+    },
+    "st": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 15,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 103212,
+      "reportedSentences": 0,
+      "validatedSentences": 2339,
+      "unvalidatedSentences": 14837,
+      "clips": 15,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 1399288,
+      "checksum": "5bc55e5bb4175beae465b54684198f647e27364b2096c925d19f44a47a65142e",
+      "avgDurationSecs": 6.881,
+      "validDurationSecs": 0,
+      "totalHrs": 0.02,
+      "validHrs": 0
+    },
+    "sv-SE": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 25,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 149040,
+      "reportedSentences": 0,
+      "validatedSentences": 26897,
+      "unvalidatedSentences": 6582,
+      "clips": 25,
+      "splits": {
+        "accent": {
+          "": 5
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 4,
+      "size": 2996498,
+      "checksum": "79892335ec1fbd9d3bac6d53a8662e86849121d5c50ae54f821b6bd0e2d8be18",
+      "avgDurationSecs": 5.962,
+      "validDurationSecs": 0,
+      "totalHrs": 0.04,
+      "validHrs": 0
+    },
+    "sw": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 507,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 2870640,
+      "reportedSentences": 1,
+      "validatedSentences": 134729,
+      "unvalidatedSentences": 5760,
+      "clips": 507,
+      "splits": {
+        "accent": {
+          "": 40
+        },
+        "variant": {
+          "sw-sanifu": 121,
+          "sw-baratz": 272
+        },
+        "age": {
+          "": 0.2426,
+          "twenties": 0.712,
+          "thirties": 0.0454
+        },
+        "gender": {
+          "": 0.43,
+          "female_feminine": 0.5661,
+          "male_masculine": 0.0039
+        },
+        "sentence_domain": {}
+      },
+      "users": 21,
+      "size": 25768556,
+      "checksum": "2b4d0b22784518e12ec8f524a0bf3af5740941584199f0ccc1edb49515ffa5ea",
+      "avgDurationSecs": 5.662,
+      "validDurationSecs": 0,
+      "totalHrs": 0.79,
+      "validHrs": 0
+    },
+    "ta": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 30,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 231336,
+      "reportedSentences": 0,
+      "validatedSentences": 118292,
+      "unvalidatedSentences": 550,
+      "clips": 30,
+      "splits": {
+        "accent": {
+          "": 10
+        },
+        "variant": {},
+        "age": {
+          "": 0.6667,
+          "twenties": 0.3333
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 5,
+      "size": 10590094,
+      "checksum": "cfc127564352598ddf2cedc998a05c67d12677c3360a0930b63550957fa29b5b",
+      "avgDurationSecs": 7.711,
+      "validDurationSecs": 0,
+      "totalHrs": 0.06,
+      "validHrs": 0
+    },
+    "te": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 30,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 147060,
+      "reportedSentences": 0,
+      "validatedSentences": 372,
+      "unvalidatedSentences": 19700,
+      "clips": 30,
+      "splits": {
+        "accent": {
+          "": 5
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "language_fundamentals": 1
+        }
+      },
+      "users": 2,
+      "size": 2172195,
+      "checksum": "af7b8a05095053d8f6466a329d284b98c56ed336ae6f966a7614ac0f71aaba1a",
+      "avgDurationSecs": 4.902,
+      "validDurationSecs": 0,
+      "totalHrs": 0.04,
+      "validHrs": 0
+    },
+    "tg": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 25,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 125928,
+      "reportedSentences": 0,
+      "validatedSentences": 4035,
+      "unvalidatedSentences": 6936,
+      "clips": 25,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "language_fundamentals": 14,
+          "general": 8,
+          "news_current_affairs": 3,
+          "media_entertainment": 3,
+          "history_law_government": 2
+        }
+      },
+      "users": 1,
+      "size": 1554244,
+      "checksum": "0e0cb101de2054bd65b3417a7551bc044724aa9497017fea0855bf7602c15022",
+      "avgDurationSecs": 5.037,
+      "validDurationSecs": 0,
+      "totalHrs": 0.03,
+      "validHrs": 0
+    },
+    "th": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 1705,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 6909516,
+      "reportedSentences": 3,
+      "validatedSentences": 64613,
+      "unvalidatedSentences": 121780,
+      "clips": 1705,
+      "splits": {
+        "accent": {
+          "": 10
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 3,
+      "size": 52220960,
+      "checksum": "d14d2de98b81399eba27758c4658ed53fc14335757be49aeab68f37e6239c04c",
+      "avgDurationSecs": 4.053,
+      "validDurationSecs": 0,
+      "totalHrs": 1.91,
+      "validHrs": 0
+    },
+    "tig": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 1,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 3240,
+      "reportedSentences": 4,
+      "validatedSentences": 5422,
+      "unvalidatedSentences": 90,
+      "clips": 1,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 387871,
+      "checksum": "08579cbe9f4594f55d591becc53ecd3ed405c4959a319bd392dd52f971e3e75a",
+      "avgDurationSecs": 3.24,
+      "validDurationSecs": 0,
+      "totalHrs": 0,
+      "validHrs": 0
+    },
+    "tk": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 120,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 649548,
+      "reportedSentences": 0,
+      "validatedSentences": 2496,
+      "unvalidatedSentences": 236,
+      "clips": 120,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 5,
+      "size": 3776934,
+      "checksum": "91929be2850e61fd9f7e495202a69f49456df1e3fe9bd36698ca482a9e42fc22",
+      "avgDurationSecs": 5.413,
+      "validDurationSecs": 0,
+      "totalHrs": 0.18,
+      "validHrs": 0
+    },
+    "tn": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 30,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 137808,
+      "reportedSentences": 0,
+      "validatedSentences": 1767,
+      "unvalidatedSentences": 15340,
+      "clips": 30,
+      "splits": {
+        "accent": {},
+        "variant": {
+          "tn-central": 30
+        },
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 1865955,
+      "checksum": "42ee91d9e7e1625f687d45c000a6da5427be7ef489d548ae01499547a9643985",
+      "avgDurationSecs": 4.594,
+      "validDurationSecs": 0,
+      "totalHrs": 0.03,
+      "validHrs": 0
+    },
+    "tok": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 40,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 182664,
+      "reportedSentences": 0,
+      "validatedSentences": 7535,
+      "unvalidatedSentences": 2234,
+      "clips": 40,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 2,
+      "size": 1580021,
+      "checksum": "1f5e32a6da65671c55607116b4b4882b81f7ec31f9c607e81cd3325db4047fa8",
+      "avgDurationSecs": 4.567,
+      "validDurationSecs": 0,
+      "totalHrs": 0.05,
+      "validHrs": 0
+    },
+    "tr": {
+      "buckets": {
+        "dev": 19,
+        "invalidated": 26,
+        "other": 1,
+        "test": 18,
+        "train": 29,
+        "validated": 66
+      },
+      "duration": 542556,
+      "reportedSentences": 0,
+      "validatedSentences": 410568,
+      "unvalidatedSentences": 5558,
+      "clips": 93,
+      "splits": {
+        "accent": {
+          "": 40
+        },
+        "variant": {},
+        "age": {
+          "": 0.6237,
+          "thirties": 0.0538,
+          "fourties": 0.0538,
+          "twenties": 0.2688
+        },
+        "gender": {
+          "": 0.7849,
+          "female_feminine": 0.0538,
+          "male_masculine": 0.1613
+        },
+        "sentence_domain": {}
+      },
+      "users": 17,
+      "size": 32603064,
+      "checksum": "9f946c2d6a77523926da4abe67868957ea792dc3b8064d2db95d8d87b0a776ee",
+      "avgDurationSecs": 5.834,
+      "validDurationSecs": 385.04,
+      "totalHrs": 0.15,
+      "validHrs": 0.1
+    },
+    "ts": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 95,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 481644,
+      "reportedSentences": 5,
+      "validatedSentences": 358,
+      "unvalidatedSentences": 16008,
+      "clips": 95,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 2,
+      "size": 3862653,
+      "checksum": "88db3aaabe13987d29754b94c62a8295def3e84234d68d3ae5293e35cf4813b1",
+      "avgDurationSecs": 5.07,
+      "validDurationSecs": 0,
+      "totalHrs": 0.13,
+      "validHrs": 0
+    },
+    "tt": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 38,
+        "other": 74,
+        "test": 479,
+        "train": 3947,
+        "validated": 4435
+      },
+      "duration": 18257112,
+      "reportedSentences": 1,
+      "validatedSentences": 24310,
+      "unvalidatedSentences": 14796,
+      "clips": 4547,
+      "splits": {
+        "accent": {
+          "": 10
+        },
+        "variant": {},
+        "age": {
+          "": 0.0081,
+          "sixties": 0.9919
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "language_fundamentals": 390,
+          "general": 1655,
+          "service_retail": 4,
+          "history_law_government": 428,
+          "media_entertainment": 138,
+          "healthcare": 208,
+          "nature_environment": 294,
+          "technology_robotics": 146,
+          "agriculture_food": 6,
+          "finance": 1,
+          "automotive_transport": 1
+        }
+      },
+      "users": 6,
+      "size": 109129446,
+      "checksum": "20533b1fe1522dc8e5b03c0ac10ecf8cbc418437e1e8e7dd9cdf801e30f883bc",
+      "avgDurationSecs": 4.015,
+      "validDurationSecs": 17807.41,
+      "totalHrs": 5.07,
+      "validHrs": 4.94
+    },
+    "ug": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 27,
+        "other": 0,
+        "test": 90,
+        "train": 522,
+        "validated": 612
+      },
+      "duration": 6424416,
+      "reportedSentences": 0,
+      "validatedSentences": 231531,
+      "unvalidatedSentences": 10974,
+      "clips": 639,
+      "splits": {
+        "accent": {
+          "": 10
+        },
+        "variant": {
+          "ug-Arab": 50
+        },
+        "age": {
+          "": 0.0407,
+          "thirties": 0.0313,
+          "twenties": 0.795,
+          "teens": 0.1017,
+          "fifties": 0.0313
+        },
+        "gender": {
+          "": 0.1737,
+          "do_not_wish_to_say": 0.1017,
+          "transgender": 0.7246
+        },
+        "sentence_domain": {
+          "general": 12
+        }
+      },
+      "users": 12,
+      "size": 56734560,
+      "checksum": "f18429939d76f7cd3692975c5fbd36bbb2d464c0753a2ed819b2cf5c7d538661",
+      "avgDurationSecs": 10.054,
+      "validDurationSecs": 6152.962,
+      "totalHrs": 1.78,
+      "validHrs": 1.7
+    },
+    "uk": {
+      "buckets": {
+        "dev": 215,
+        "invalidated": 13,
+        "other": 377,
+        "test": 86,
+        "train": 399,
+        "validated": 700
+      },
+      "duration": 5121540,
+      "reportedSentences": 4,
+      "validatedSentences": 212683,
+      "unvalidatedSentences": 2081,
+      "clips": 1090,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "thirties": 0.2532,
+          "": 0.1312,
+          "fourties": 0.0009,
+          "teens": 0.6147
+        },
+        "gender": {
+          "female_feminine": 0.0505,
+          "": 0.7459,
+          "male_masculine": 0.2037
+        },
+        "sentence_domain": {
+          "healthcare": 1
+        }
+      },
+      "users": 10,
+      "size": 43958011,
+      "checksum": "3ec0b7a15c6bc5b422ce1690650b4f1025dca69c0359712bcbb4134597623bc1",
+      "avgDurationSecs": 4.699,
+      "validDurationSecs": 3289.062,
+      "totalHrs": 1.42,
+      "validHrs": 0.91
+    },
+    "ur": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 109,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 646956,
+      "reportedSentences": 8,
+      "validatedSentences": 21900,
+      "unvalidatedSentences": 69774,
+      "clips": 109,
+      "splits": {
+        "accent": {
+          "": 20
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "general": 4,
+          "media_entertainment": 4
+        }
+      },
+      "users": 4,
+      "size": 10484143,
+      "checksum": "d0e79453b5c4bf39c3253dcaed14eb9235fc07cf4c76a146d532cd60c2469a1e",
+      "avgDurationSecs": 5.935,
+      "validDurationSecs": 0,
+      "totalHrs": 0.17,
+      "validHrs": 0
+    },
+    "uz": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 10218,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 44927928,
+      "reportedSentences": 354,
+      "validatedSentences": 149851,
+      "unvalidatedSentences": 136816,
+      "clips": 10218,
+      "splits": {
+        "accent": {
+          "": 2083
+        },
+        "variant": {},
+        "age": {
+          "thirties": 0.081,
+          "twenties": 0.2563,
+          "teens": 0.6457,
+          "nineties": 0.0103,
+          "": 0.0067
+        },
+        "gender": {
+          "": 0.9448,
+          "female_feminine": 0.053,
+          "do_not_wish_to_say": 0.0012,
+          "male_masculine": 0.001
+        },
+        "sentence_domain": {
+          "general": 2,
+          "healthcare": 2,
+          "media_entertainment": 2
+        }
+      },
+      "users": 50,
+      "size": 284765021,
+      "checksum": "3d8083a14264f2df502068694190ba5697ebdafda2f9c6300aae49ff00306e73",
+      "avgDurationSecs": 4.397,
+      "validDurationSecs": 0,
+      "totalHrs": 12.47,
+      "validHrs": 0
+    },
+    "vi": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 5,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 24660,
+      "reportedSentences": 0,
+      "validatedSentences": 16665,
+      "unvalidatedSentences": 5393,
+      "clips": 5,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "general": 5
+        }
+      },
+      "users": 1,
+      "size": 1503492,
+      "checksum": "ffa9c71979a1d9849541d7b1f5e743a64fbca74f078640cc9b8ffb24c7361620",
+      "avgDurationSecs": 4.932,
+      "validDurationSecs": 0,
+      "totalHrs": 0,
+      "validHrs": 0
+    },
+    "wbl": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 15,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 99396,
+      "reportedSentences": 0,
+      "validatedSentences": 5493,
+      "unvalidatedSentences": 114,
+      "clips": 15,
+      "splits": {
+        "accent": {
+          "": 15
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 946838,
+      "checksum": "d743d1f3385acdf6af92dd075ed168758ae2b7e130a79cbb1bae2404d4de9d78",
+      "avgDurationSecs": 6.626,
+      "validDurationSecs": 0,
+      "totalHrs": 0.02,
+      "validHrs": 0
+    },
+    "xh": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 10,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 78660,
+      "reportedSentences": 0,
+      "validatedSentences": 1476,
+      "unvalidatedSentences": 14922,
+      "clips": 10,
+      "splits": {
+        "accent": {
+          "": 5
+        },
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 2,
+      "size": 1607218,
+      "checksum": "f5dabb2cc98b60ebddffa01e1cf8762109b29f614d6fe4692e94997afabbb2c5",
+      "avgDurationSecs": 7.866,
+      "validDurationSecs": 0,
+      "totalHrs": 0.02,
+      "validHrs": 0
+    },
+    "yi": {
+      "buckets": {
+        "dev": 3,
+        "invalidated": 2,
+        "other": 75,
+        "test": 6,
+        "train": 14,
+        "validated": 23
+      },
+      "duration": 383508,
+      "reportedSentences": 0,
+      "validatedSentences": 1551,
+      "unvalidatedSentences": 84,
+      "clips": 100,
+      "splits": {
+        "accent": {
+          "": 70
+        },
+        "variant": {},
+        "age": {
+          "": 0.4,
+          "twenties": 0.6
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "general": 2,
+          "nature_environment": 1
+        }
+      },
+      "users": 5,
+      "size": 2311742,
+      "checksum": "cb908406564f733aeb67a6d71419c3bb72a46b71184f4e57ddd10561660a890e",
+      "avgDurationSecs": 3.835,
+      "validDurationSecs": 88.207,
+      "totalHrs": 0.1,
+      "validHrs": 0.02
+    },
+    "yo": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 40,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 272520,
+      "reportedSentences": 0,
+      "validatedSentences": 5421,
+      "unvalidatedSentences": 15,
+      "clips": 40,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 0.625,
+          "thirties": 0.375
+        },
+        "gender": {
+          "": 0.625,
+          "female_feminine": 0.375
+        },
+        "sentence_domain": {}
+      },
+      "users": 5,
+      "size": 1837931,
+      "checksum": "494f837b7f797715439806ef4cd9314a039c8bab86204ba774ba65705d5334ca",
+      "avgDurationSecs": 6.813,
+      "validDurationSecs": 0,
+      "totalHrs": 0.07,
+      "validHrs": 0
+    },
+    "yue": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 367,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 1428300,
+      "reportedSentences": 16,
+      "validatedSentences": 18617,
+      "unvalidatedSentences": 10117,
+      "clips": 367,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 0.2452,
+          "fourties": 0.7548
+        },
+        "gender": {
+          "": 0.2452,
+          "female_feminine": 0.7548
+        },
+        "sentence_domain": {
+          "general": 16,
+          "healthcare": 3,
+          "service_retail": 8,
+          "nature_environment": 3,
+          "news_current_affairs": 2,
+          "history_law_government": 3,
+          "media_entertainment": 3,
+          "agriculture_food": 2,
+          "finance": 1
+        }
+      },
+      "users": 8,
+      "size": 8346323,
+      "checksum": "a060104dcbd77ec8ed082f632f78d8a7c817f735232d135b16665621ffd55173",
+      "avgDurationSecs": 3.892,
+      "validDurationSecs": 0,
+      "totalHrs": 0.39,
+      "validHrs": 0
+    },
+    "zh-CN": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 459,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 2604492,
+      "reportedSentences": 0,
+      "validatedSentences": 59269,
+      "unvalidatedSentences": 932,
+      "clips": 459,
+      "splits": {
+        "accent": {
+          "130000": 5,
+          "230000": 105,
+          "320000": 47,
+          "410000": 5,
+          "440000": 15,
+          "500000": 5,
+          "610000": 5,
+          "": 84
+        },
+        "variant": {},
+        "age": {
+          "": 0.2963,
+          "twenties": 0.671,
+          "thirties": 0.0327
+        },
+        "gender": {
+          "": 0.7603,
+          "female_feminine": 0.2397
+        },
+        "sentence_domain": {
+          "general": 113,
+          "finance": 9,
+          "news_current_affairs": 17,
+          "history_law_government": 87,
+          "technology_robotics": 10,
+          "healthcare": 4,
+          "media_entertainment": 83,
+          "nature_environment": 11,
+          "service_retail": 1,
+          "agriculture_food": 4,
+          "language_fundamentals": 5,
+          "automotive_transport": 4
+        }
+      },
+      "users": 35,
+      "size": 18983301,
+      "checksum": "f16e0630bc8ac8c98760d6862844be5250e3248a23619fc1c0d023d8c0c3d1d9",
+      "avgDurationSecs": 5.674,
+      "validDurationSecs": 0,
+      "totalHrs": 0.72,
+      "validHrs": 0
+    },
+    "zh-HK": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 15,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 79560,
+      "reportedSentences": 0,
+      "validatedSentences": 20199,
+      "unvalidatedSentences": 31,
+      "clips": 15,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {
+          "general": 4,
+          "service_retail": 1
+        }
+      },
+      "users": 3,
+      "size": 1681005,
+      "checksum": "37b50aa8954e4b191e6ad88354e7411276b1a5cc59bce4804d9136420118a9b5",
+      "avgDurationSecs": 5.304,
+      "validDurationSecs": 0,
+      "totalHrs": 0.02,
+      "validHrs": 0
+    },
+    "zh-TW": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 324,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 1125540,
+      "reportedSentences": 3,
+      "validatedSentences": 21079,
+      "unvalidatedSentences": 1702,
+      "clips": 324,
+      "splits": {
+        "accent": {
+          "taipei_city": 130,
+          "changhua_county": 5,
+          "new_taipei_city": 20,
+          "taichung_city": 48,
+          "kaohsiung_city": 5
+        },
+        "variant": {},
+        "age": {
+          "thirties": 0.5093,
+          "": 0.2253,
+          "fourties": 0.2191,
+          "twenties": 0.0463
+        },
+        "gender": {
+          "male_masculine": 0.6512,
+          "": 0.3488
+        },
+        "sentence_domain": {
+          "general": 251,
+          "technology_robotics": 130,
+          "language_fundamentals": 67,
+          "nature_environment": 9,
+          "agriculture_food": 59,
+          "service_retail": 57,
+          "automotive_transport": 5,
+          "finance": 3
+        }
+      },
+      "users": 15,
+      "size": 7757491,
+      "checksum": "f391b20b3c2e3497968a2867d0cab5c48315efdcf619e2c76c3177ab4584ae1c",
+      "avgDurationSecs": 3.474,
+      "validDurationSecs": 0,
+      "totalHrs": 0.31,
+      "validHrs": 0
+    },
+    "zoc": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 3,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 22896,
+      "reportedSentences": 0,
+      "validatedSentences": 1481,
+      "unvalidatedSentences": 7,
+      "clips": 3,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 1
+        },
+        "gender": {
+          "": 1
+        },
+        "sentence_domain": {}
+      },
+      "users": 1,
+      "size": 221090,
+      "checksum": "b04691bda06a9a06d440a06950e1fe2aa13c41871245113fd72ed8a5a84f65f4",
+      "avgDurationSecs": 7.632,
+      "validDurationSecs": 0,
+      "totalHrs": 0,
+      "validHrs": 0
+    },
+    "zu": {
+      "buckets": {
+        "dev": 0,
+        "invalidated": 0,
+        "other": 70,
+        "test": 0,
+        "train": 0,
+        "validated": 0
+      },
+      "duration": 423216,
+      "reportedSentences": 0,
+      "validatedSentences": 1321,
+      "unvalidatedSentences": 19378,
+      "clips": 70,
+      "splits": {
+        "accent": {},
+        "variant": {},
+        "age": {
+          "": 0.4286,
+          "twenties": 0.5714
+        },
+        "gender": {
+          "": 0.4286,
+          "female_feminine": 0.5714
+        },
+        "sentence_domain": {}
+      },
+      "users": 5,
+      "size": 3646373,
+      "checksum": "baf7a86d99733cb549e7dd26141af092216630d43d65a784fddd10a36b1393bb",
+      "avgDurationSecs": 6.046,
+      "validDurationSecs": 0,
+      "totalHrs": 0.11,
+      "validHrs": 0
+    }
+  },
+  "totalDuration": 877623660,
+  "totalValidDurationSecs": 85752,
+  "totalHrs": 243,
+  "totalValidHrs": 24
+}
