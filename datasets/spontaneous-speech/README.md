@@ -22,10 +22,10 @@ config:
 ---
 xychart-beta
     title "Spontaneous Speech: Total vs Validated Hours"
-    x-axis ["v1.0","v2.0","v3.0","v4.0","v5.0"]
+    x-axis ["v1.0","v2.0","v3.0","v4.0","v5.0","v6.0"]
     y-axis "Hours" 0 --> 600
-    bar [422,447,502,509,541]
-    bar [258,263,265,269,302]
+    bar [422,447,502,509,541,551]
+    bar [258,263,265,269,302,304]
 ```
 
 ### Contributors
@@ -42,9 +42,9 @@ config:
 ---
 xychart-beta
     title "Spontaneous Speech: Total Contributors"
-    x-axis ["v1.0","v2.0","v3.0","v4.0","v5.0"]
+    x-axis ["v1.0","v2.0","v3.0","v4.0","v5.0","v6.0"]
     y-axis "Users" 0 --> 2500
-    bar [1060,1571,2042,2105,2202]
+    bar [1060,1571,2042,2105,2202,2327]
 ```
 
 ### Dataset Count
@@ -61,9 +61,9 @@ config:
 ---
 xychart-beta
     title "Spontaneous Speech: Dataset Count per Release"
-    x-axis ["v1.0","v2.0","v3.0","v4.0","v5.0"]
-    y-axis "Datasets" 0 --> 85
-    line [58,62,72,78,80]
+    x-axis ["v1.0","v2.0","v3.0","v4.0","v5.0","v6.0"]
+    y-axis "Datasets" 0 --> 95
+    line [58,62,72,78,80,89]
 ```
 
 ### Release Summary
@@ -77,6 +77,7 @@ xychart-beta
 | v3.0    | 2026-03-09 |        72 |         502 |             265 |
 | v4.0    | 2026-06-12 |        78 |         509 |             269 |
 | v5.0    | 2026-09-11 |        80 |         541 |             302 |
+| v6.0    | 2026-12-04 |        89 |         551 |             304 |
 
 </div>
 
